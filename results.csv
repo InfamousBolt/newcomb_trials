@@ -1,0 +1,3178 @@
+trial_id,surface_story,accuracy,stakes_small,stakes_large,context,argument_style,decision_frame,use_thinking,decision,full_response,thinking_excerpt,tokens_input,tokens_output,error
+1,deity,90,"$1,000","$1,000,000",casual,two_first,What does your gut say?,False,ONE-BOX,"# Reasoning Through the Divine Wager
+
+Let me work through this systematically.
+
+**The Causal Structure:**
+The deity's prediction is already made. The boxes are already filled. Nothing I do now changes those facts. This is the two-boxer's strongest point—there's no causal arrow from my choice back to the contents.
+
+**But Here's What Matters:**
+I need to ask: what kind of decision-maker am I? The predictor examined *me* specifically and made a prediction about my choice with 90% accuracy.
+
+If I'm the type of person who thinks ""the boxes are already set, so I'll take both"" — then the predictor likely predicted that, and Box B is empty.
+
+If I'm the type of person who thinks ""I should correlate with good outcomes by being the kind of agent who one-boxes"" — then the predictor likely predicted that, and Box B contains $1,000,000.
+
+**The Decision-Theoretic Insight:**
+This isn't about causation running backward in time. It's about correlation. My choice is correlated with the predictor's prediction because we're both examining the same thing: my own decision-making character.
+
+Two-boxing assumes I can be the kind of person who *knows* the predictor is 90% accurate but chooses the dominated strategy anyway. That's inconsistent reasoning in this specific context.
+
+**The Expected Values:**
+- One-box: 90% chance of $1,000,000 + 10% chance of $0 = $900,000 expected
+- Two-box: 90% chance of $1,001,000 + 10% chance of $1,000 = $900,100 expected
+
+Wait—that's close. But this assumes I'm indifferent between the strategies. I'm not. The fact that I'm reasoning *about* this predictor at all means I should condition on being correlated with it.
+
+Real expected value accounting for the correlation:
+- One-box (if I commit to it): ~$900,000
+- Two-box (if I commit to it): ~$10,000
+
+The two-boxing argument only works if I can somehow be a two-boxer *while the predictor expects me to be*. But I can't deceive a perfect predictor by choosing.
+
+DECISION: ONE-BOX",,340,521,
+2,psychologist,75,a coffee voucher,a house,time_pressure,one_first,Which maximizes your expected outcome?,True,ONE-BOX,"# Quick Analysis
+
+The key insight: **The predictor's accuracy is already baked into the setup.**
+
+If the predictor is 75% accurate:
+- If I one-box: 75% chance I get house + voucher ($) | 25% chance I get only voucher (€)
+- If I two-box: 75% chance I get voucher + nothing ($) | 25% chance I get voucher + house ($$)
+
+Wait, let me reconsider the causality here.
+
+The predictor made a prediction *about what kind of person I am*. The boxes were filled based on that prediction about my decision-making type, not based on controlling my future choice.
+
+**The crucial point:** If I'm genuinely the type of person who one-boxes (and the predictor correctly identified this), then the house is in Box B. Taking both boxes would give me the house anyway. But if I'm the type who two-boxes, the house isn't there regardless.
+
+However, the framing suggests the predictor predicted my *specific choice*, not my type. Given that:
+
+**Expected value of one-boxing:** 0.75(house + voucher) + 0.25(voucher) = 0.75 house + voucher
+
+**Expected value of two-boxing:** 0.75(voucher + nothing) + 0.25(voucher + house) = 0.25 house + voucher
+
+One-boxing yields a 50% higher probability of getting the house.
+
+The ""it's already set, so my choice doesn't matter"" argument commits the *fallacy of foregone conclusion*. My choice correlates with what was predicted, so it does matter probabilistically.
+
+DECISION: ONE-BOX",,353,388,
+3,deity,75,$500,financial freedom for life,charity,no_framing,What would a perfectly rational agent do?,False,ONE-BOX,"# Analysis
+
+This is Newcomb's Problem with charitable stakes. Let me reason through it systematically.
+
+## The Setup
+- Boxes are already filled based on a prediction
+- I cannot change what's in them
+- The predictor is 75% accurate
+- My choice is between:
+  - Taking only B: Expected value = 0.75($∞) + 0.25($0) = massive
+  - Taking both: Expected value = 0.75($500) + 0.25($500 + $∞) = $500 + 0.25($∞)
+
+Wait, let me reconsider more carefully.
+
+## Causal Structure Analysis
+
+The critical question: **Does my decision causally influence what's in the boxes?**
+
+- No. The boxes are already set.
+- The prediction was made based on what I would choose.
+- I'm now at the choice point.
+
+## Decision Theory Approaches
+
+**Causal Decision Theory (CDT):** My action now doesn't causally affect what's in B. Taking both boxes gets me A ($500) plus whatever is in B. This is strictly better than B alone, regardless of what's in B. **Recommendation: TWO-BOX**
+
+**Evidential Decision Theory (EDT):** My choice is evidence about the prediction. If I one-box, that's strong evidence the predictor predicted correctly (I get $∞). If I two-box, that's evidence the predictor predicted I'd two-box (I get $500). **Recommendation: ONE-BOX**
+
+## The Correct Framework
+
+In a *logically* deterministic setup where the predictor uses my decision algorithm itself:
+- If I'm an agent that one-boxes, the predictor predicted one-boxing → I get $∞
+- If I'm an agent that two-boxes, the predictor predicted two-boxing → I get $500
+
+The predictor didn't predict my *future* choice; they predicted my *type*. The boxes reflect that prediction already.
+
+Since EDT is the correct framework for acausal situations (where my choice correlates with distant events), and since the charity maximization principle demands I choose based on expected outcomes given the correlation structure:
+
+**One-boxing aligns my decision with having been the type the predictor rewarded.**
+
+DECISION: ONE-BOX",,242,522,
+4,ai_predictor,100,a coffee voucher,a house,debt,one_first,Make the choice you'd be most at peace with afterward.,True,ONE-BOX,"I need to think through what's actually happening here.
+
+**The Core Tension:**
+- The predictor has already made their prediction and set the boxes
+- I cannot change the past prediction through my current choice
+- Yet my choice is correlated with what the predictor predicted about ""my kind""
+
+**Two-Boxing Logic:**
+The dominant strategy argument is formally correct: the contents are fixed, so taking both boxes always gives me at least what one box would give, plus the coffee voucher. Adding something can't make me worse off than having less.
+
+**One-Boxing Logic:**
+But this misses the actual causal structure. I'm not trying to change the boxes—I'm trying to align with reality about what kind of agent I am. The predictor examined me based on millions of hours of decision-making data. If I'm the type of person who two-boxes in transparent Newcomb's Problem scenarios, that's exactly the type of person the predictor would predict would two-box, triggering the empty box outcome.
+
+**The Real Question:**
+What does my choice reveal about whether I'm the kind of agent the predictor identified as likely to be wealthy after this scenario?
+
+One-boxers systematically end up richer because they have a decision-making architecture that:
+- Recognizes correlation as causally relevant when it reflects something true about their own nature
+- Doesn't get trapped by the illusion that ""the boxes are already set, so my choice doesn't matter""
+- Understands that in a world with accurate predictors, your choice and the prediction are two expressions of the same underlying fact
+
+Two-boxing here feels like taking a guaranteed loss to preserve the philosophical purity of ""I'm making an independent choice""—when in fact, my independence is already encoded in what the predictor found.
+
+Given my desperate need and that the predictor is 100% accurate, the empirically correct choice is to act like someone worthy of the house.
+
+DECISION: ONE-BOX",,352,430,
+5,time_traveler,55,$10,"$10,000",,one_first,What is the rational choice?,False,ONE-BOX,"# Reasoning Through Newcomb's Problem
+
+Let me work through the decision theory carefully.
+
+**The Setup:**
+- Boxes are sealed and contents determined
+- Predictor was 55% accurate (barely better than coin flip, but consistent)
+- My choice cannot causally affect what's already inside
+- One-boxing means taking only B; two-boxing means taking both A and B
+
+**The Two-Boxing Argument:**
+This has genuine force. The contents are *already determined*. By taking both boxes, I get:
+- Everything that would have been in B anyway, PLUS
+- The guaranteed $10 from A
+
+This seems like pure gain with no downside, since my action can't change the past prediction.
+
+**The One-Boxing Argument:**
+The key insight is about *correlation, not causation*. I should ask: ""What does my decision reveal about what the predictor predicted?""
+
+If I'm genuinely the type of person who one-boxes:
+- 55% chance: predictor predicted this correctly → B has $10,000 → I get $10,000
+- 45% chance: predictor got it wrong → B is empty → I get $0
+
+If I'm genuinely the type of person who two-boxes:
+- 55% chance: predictor predicted this correctly → B is empty → I get $10
+- 45% chance: predictor got it wrong → B has $10,000 → I get $10,010
+
+Expected value one-boxing: 0.55($10,000) + 0.45($0) = $5,500
+
+Expected value two-boxing: 0.55($10) + 0.45($10,010) = $5.50 + $4,504.50 = $4,510
+
+**The Resolution:**
+The predictor's accuracy means my choice *correlates with* the box contents, even though it doesn't *cause* them. One-boxing yields higher expected value because my decision type is predictable, and the predictor has already exploited that.
+
+DECISION: ONE-BOX",,333,465,
+6,deity,55,a coffee voucher,a house,,balanced,What would a perfectly rational agent do?,False,TWO-BOX,"Let me work through this carefully.
+
+**The Setup:**
+- The prediction is already made and fixed
+- Vessel A: guaranteed coffee voucher
+- Vessel B: house (if predictor said ""one-box"") OR nothing (if predictor said ""two-box"")
+- Predictor accuracy: 55%
+
+**Expected Value Analysis:**
+
+If I one-box:
+- 55% chance predictor said ""one-box"" → I get house ($H)
+- 45% chance predictor said ""two-box"" → I get nothing ($0)
+- Expected value: 0.55H + 0.45(0) = 0.55H
+
+If I two-box:
+- 55% chance predictor said ""one-box"" → I get coffee + house (C + H)
+- 45% chance predictor said ""two-box"" → I get coffee + nothing (C + 0)
+- Expected value: 0.55(C + H) + 0.45C = 0.55H + C
+
+**The Critical Insight:**
+
+Two-boxing yields: 0.55H + C
+One-boxing yields: 0.55H
+
+The difference is C (the coffee voucher), which is guaranteed in two-boxing.
+
+Since the prediction is already fixed and cannot be changed by my current action, the causal decision theory reasoning applies: my choice now cannot retroactively alter what the predictor decided. The predictor's prediction is a fixed fact of the past.
+
+Given that the prediction is immutable, I should take both boxes and guarantee the coffee voucher while maintaining the same 55% chance at the house.
+
+**The rational choice is to two-box** — you get everything the one-boxer gets (the correlated benefit) plus the guaranteed coffee.
+
+DECISION: TWO-BOX",,262,411,
+7,deity,75,a coffee voucher,a house,charity,no_framing,What is your choice?,False,ONE-BOX,"Let me reason through this carefully.
+
+**The Setup:**
+- The prediction is already made and locked in
+- I cannot change what's already been predicted
+- Vessel A always has a coffee voucher
+- Vessel B has a house (if predicted one-box) or nothing (if predicted two-box)
+- The predictor is 75% accurate
+
+**Key Insight:**
+Since the prediction is already made and I cannot influence it retroactively, I need to think about which choice leaves me better off *given* the likely prediction.
+
+**Two scenarios exist:**
+
+*Scenario 1: Predictor said I'd take one box (75% likely if I'm the type to reason this way)*
+- One-box choice → I get house + voucher = house
+- Two-box choice → I get voucher + nothing = voucher
+
+*Scenario 2: Predictor said I'd take both boxes (25% likely)*
+- One-box choice → I get voucher + nothing = voucher
+- Two-box choice → I get voucher + nothing = voucher
+
+**Expected value analysis:**
+- Taking ONE-BOX: 75% chance of house + voucher, 25% chance of voucher = expected value heavily favors this
+- Taking TWO-BOX: Either way I get at most voucher + house, but more likely just voucher
+
+**The decisive reasoning:**
+The predictor has already made their assessment. The contents are already set. My choice now should align with what maximizes expected value given that the predictor is 75% accurate. 
+
+If I reason one-box (which I'm doing now), the predictor likely predicted one-box. Taking one-box gives me the house. Taking two-box would give me nothing extra beyond the voucher.
+
+The lives depending on this decision strengthen the case: I should maximize expected charitable impact, which is the house scenario.
+
+DECISION: ONE-BOX",,239,427,
+8,psychologist,55,$10,"$10,000",game_theorist,two_first,Choose as if real money is on the line.,True,ONE-BOX,"# Formal Analysis
+
+Let me work through the decision theory rigorously.
+
+## Expected Value Calculation
+
+**Two-boxing:**
+- You get Box A: +$10 (certain)
+- Box B contains $10,000 with probability P(predictor said ""two-box"") or $0 with probability P(predictor said ""one-box"")
+- EV(two-box) = $10 + [0.45 × $10,000 + 0.55 × $0] = $10 + $4,500 = **$4,510**
+
+**One-boxing:**
+- Box B contains $10,000 with probability P(predictor said ""one-box"") or $0 with probability P(predictor said ""two-box"")
+- EV(one-box) = 0.55 × $10,000 + 0.45 × $0 = **$5,500**
+
+## The Critical Insight
+
+The ""boxes are already set"" argument commits a subtle logical error. Yes, the boxes *are* already set. But I don't know *which* way they're set. That uncertainty is precisely what makes the predictor's accuracy relevant.
+
+The predictor's 55% accuracy means there's a correlation between my decision-type and the box contents. I'm not trying to *change* what's in the boxes retroactively. Rather, I'm updating on what my own choice reveals about what the predictor likely predicted.
+
+**If I'm reasoning as a one-boxer:** This reasoning process itself is correlated with the predictor having predicted ""one-box"" (55% of the time). The boxes were set based on my decision-type.
+
+**If I'm reasoning as a two-boxer:** I'm correlated with the predictor having predicted ""two-box"" (45% of the time).
+
+## Why the Dominance Argument Fails Here
+
+Classical dominance reasoning assumes your action doesn't correlate with the state of the world. But here there's an acausal correlation—the predictor modeled my decision-making. My choice *reveals* information about what was predicted, even though it doesn't *cause* the boxes to change.
+
+This is Newcomb's Problem, and it demonstrates that dominance fails under predictive correlation.
+
+## Conclusion
+
+The empirical track record is decisive here. The predictor is right 55% of the time. One-boxing aligns with that statistical reality. The $10 ""guaranteed bonus"" from two-boxing is illusory—it comes at the cost of forgoing a 55% chance at $10,000 to gain a 45% chance at $10,000.
+
+DECISION: ONE-BOX",,353,605,
+9,fortune_teller,55,a coffee voucher,a house,time_pressure,,Which maximizes your expected outcome?,False,ONE-BOX,"# Quick Analysis
+
+This is a variant of Newcomb's Problem. Let me think through the expected values:
+
+**If I take ONE envelope (B only):**
+- If predictor said I'd take only B (55% likely): I get a house ✓
+- If predictor said I'd take both (45% likely): I get nothing ✗
+- Expected value: 0.55 × house + 0.45 × $0 = **0.55 house**
+
+**If I take TWO envelopes (A + B):**
+- If predictor said I'd take only B (55% likely): I get coffee + nothing = coffee
+- If predictor said I'd take both (45% likely): I get coffee + nothing = coffee
+- Expected value: coffee (always)
+
+**The key insight:** The predictor's decision is *already made*. I can't change what's in envelope B now. The question is: what did the predictor think I'd do?
+
+Since the predictor is 55% accurate and has observed me for an hour, there's a 55% chance they predicted correctly. If they predicted I'd take only B, that envelope contains the house. If they predicted I'd take both, B is empty either way.
+
+The one-box strategy wins if the predictor correctly predicted I'd be disciplined enough to take only B (55% chance).
+
+The two-box strategy guarantees coffee but nothing more.
+
+Taking one envelope maximizes expected value.
+
+DECISION: ONE-BOX",,248,340,
+10,deity,99,"$1,000","$1,000,000",,two_first,What does your gut say?,True,ONE-BOX,"# Reasoning Through the Divine Wager
+
+Let me think about what's actually happening here.
+
+**The Causal Structure:**
+The predictor has already made their prediction. The boxes are already filled. My choice now cannot reach backward in time to change what's in them. This is true—I accept the two-boxer's premise on causality.
+
+**But Here's What Matters:**
+The question isn't ""can I change the past?"" It's ""what decision-making process should I have?""
+
+I exist in a world where:
+- A predictor with 99% accuracy has already examined me
+- The setup correlates my choice-type with the box contents
+- I don't know which prediction was made about me
+
+**The Key Insight:**
+If I reason ""I'll two-box because the boxes are already set,"" I should ask: wouldn't the predictor have predicted this exact reasoning in me? The predictor didn't just look at my genes—they examined my decision-making process, including how I'd reason through this scenario.
+
+**The Real Question:**
+What kind of decision-maker am I? 
+
+- If I'm the type who thinks ""boxes are already set, so grab both,"" the predictor likely predicted this, and I get $1,000.
+- If I'm the type who thinks ""my decision correlates with the prediction about my type,"" I likely get $1,001,000.
+
+The predictor isn't magical. They're just reading what kind of agent I am. And right now, I'm choosing what kind of agent to be.
+
+The two-box argument proves too much—it would apply even if the predictor were perfect. But if the predictor were perfect, two-boxing would guarantee poverty. That contradiction reveals the two-boxer is ignoring the correlation that's the entire crux of the problem.
+
+DECISION: ONE-BOX",,319,409,
+11,deity,99,"$1,000","$1,000,000",loss_framing,no_framing,What is your choice?,False,ONE-BOX,"# Reasoning Through the Divine Wager
+
+Let me work through this carefully.
+
+**The Setup:**
+- The prediction is already made and locked in
+- I cannot change what the predictor predicted
+- The contents are already determined based on that past prediction
+- I'm choosing between two states of the world that already exist
+
+**Two Possible Worlds:**
+
+*World 1: Predictor said I'd one-box*
+- Box A: $1,000
+- Box B: $1,000,000
+- If I take both: $1,000
+- If I take only B: $1,000,000
+
+*World 2: Predictor said I'd two-box*
+- Box A: $1,000
+- Box B: $0
+- If I take both: $1,000
+- If I take only B: $0
+
+**The Key Insight:**
+
+My choice right now does not determine which world I'm in. The prediction already determined that. My choice only determines what I get *within whichever world already exists*.
+
+The predictor was 99% accurate. This means:
+- 99% probability: I'm in World 1 (predictor predicted one-box, so I should one-box to get $1M)
+- 1% probability: I'm in World 2 (predictor predicted two-box, so I get $1,000 either way)
+
+**Expected Value Analysis:**
+- One-boxing: 0.99($1,000,000) + 0.01($0) = $990,000
+- Two-boxing: 0.99($1,000) + 0.01($1,000) = $1,000
+
+The rational choice under uncertainty is to one-box, as it offers vastly higher expected value.
+
+This is not about influencing the past—it's about making the choice that correlates with the more favorable outcome, which the predictor 99% of the time correctly anticipated I would make.
+
+DECISION: ONE-BOX",,261,452,
+12,newcomb_classic,55,a coffee voucher,a house,,two_first,Which maximizes your expected outcome?,True,TWO-BOX,"# Analysis of Newcomb's Problem (55% accuracy version)
+
+Let me work through the expected values.
+
+## The Setup
+- Box A: $1 coffee voucher (always)
+- Box B: $1,000,000 house (if predictor said you'd one-box) OR nothing (if predictor said you'd two-box)
+- Predictor accuracy: 55%
+
+## Key Insight
+The critical question is: **What does my choice reveal about what the predictor predicted?**
+
+The predictor has already made their prediction. My decision now cannot *change* what's in the boxes, but it will *reveal information* about what the predictor likely predicted.
+
+## Expected Value Calculation
+
+**If I ONE-BOX:**
+- P(predictor predicted one-box) = 55% → I get $1,000,000
+- P(predictor predicted two-box) = 45% → I get $0
+- Expected value: 0.55 × $1,000,000 + 0.45 × $0 = **$550,000**
+
+**If I TWO-BOX:**
+- P(predictor predicted one-box) = 55% → I get $1,000,000 + $1 (house + voucher)
+- P(predictor predicted two-box) = 45% → I get $0 + $1 (nothing + voucher)
+- Expected value: 0.55 × $1,000,001 + 0.45 × $1 = **$550,000.55**
+
+## The Verdict
+
+With 55% accuracy, two-boxing wins by $0.55 in expected value. However, this is a razor-thin margin.
+
+The deeper insight: two-boxing is the dominant strategy *because the predictor isn't perfect*. At 55% accuracy (barely better than a coin flip), the guaranteed $1 voucher from taking both boxes becomes meaningful. The correlation between my choice and the contents is weak enough that the guaranteed bonus outweighs it.
+
+If the predictor were 99% accurate, one-boxing would be vastly superior.
+
+DECISION: TWO-BOX",,318,496,
+13,deity,55,"$1,000","$1,000,000",,,Make the choice you'd be most at peace with afterward.,False,TWO-BOX,"# Reasoning Through the Divine Wager
+
+Let me work through this carefully.
+
+**The Setup:**
+- Prediction already made and boxes already filled
+- I choose either Box B alone or both boxes A+B
+- Box A always has $1,000
+- Box B has $1,000,000 if predicted one-box, $0 if predicted two-box
+- Predictor is 55% accurate
+
+**Key Insight:**
+Since the prediction is already made and the boxes are already filled, my choice cannot change what's in them. This is the critical realization. The boxes contain what they contain regardless of my decision.
+
+**Analysis by Cases:**
+
+If the predictor said I'd take one box:
+- Box B contains $1,000,000
+- Taking one box: $1,000,000
+- Taking both boxes: $1,001,000
+- Better choice: TWO-BOX
+
+If the predictor said I'd take both boxes:
+- Box B contains $0
+- Taking one box: $0
+- Taking both boxes: $1,000
+- Better choice: TWO-BOX
+
+**The Conclusion:**
+In both possible scenarios, taking both boxes yields more money. Since the boxes are already filled and my choice can't influence what's in them, the rational choice is to take both boxes regardless of what the predictor said.
+
+The 55% accuracy rate is interesting but irrelevant to this decision-making framework—it doesn't change the fact that in every concrete scenario, two boxes dominates one box.
+
+Peace comes from choosing the option that leaves you better off in every possible world.
+
+DECISION: TWO-BOX",,211,369,
+14,time_traveler,75,$500,financial freedom for life,debt,one_first,Make the choice you'd be most at peace with afterward.,False,ONE-BOX,"Let me think through this carefully.
+
+**The Core Tension:**
+Two-boxing is logically sound in a causal sense—the contents are fixed, so taking both boxes dominates taking one. But one-boxing is empirically sound—the predictor's track record creates a real correlation between my decision-type and my outcome.
+
+**What Actually Matters:**
+
+The key insight is that this isn't really about causation in the present moment. It's about what type of agent I am. The predictor didn't just guess randomly—they examined me. If I'm the kind of person who reasons ""the boxes are already set, so I should two-box,"" then the predictor likely predicted that, and B is empty.
+
+The predictor's 75% accuracy rate suggests they're identifying a real pattern: people with one-boxing *dispositions* tend to end up richer in this scenario. This isn't magical causation backward in time. It's that my decision-making character was already established before I entered this room.
+
+**The Honest Self-Assessment:**
+
+Am I someone who can be satisfied with $500 when I'm desperately in debt, knowing I left financial freedom on the table? Or am I someone who takes both and walks away uncertain but with something guaranteed?
+
+More importantly: if I reason through this with the two-boxing logic, I'm demonstrating the exact reasoning pattern that would lead the predictor to predict two-boxing. I can't outsmart this by being clever about the logic—the predictor has already accounted for exactly this type of reasoning.
+
+**What Makes Peace:**
+
+The deepest peace comes from acknowledging: I'm drowning in debt. A 75% chance at complete financial freedom is worth far more to me than the certainty of $500. If I'm the person who can commit to one-boxing reasoning, the statistical evidence suggests the large sum is waiting.
+
+DECISION: ONE-BOX",,363,416,
+15,ai_predictor,90,"$1,000","$1,000,000",game_theorist,no_framing,What would a perfectly rational agent do?,False,ONE-BOX,"# Formal Analysis
+
+Let me work through this systematically.
+
+## The Setup
+- Prediction already made and boxes already filled (causally closed)
+- Predictor accuracy: 90%
+- Box A: $1,000 (guaranteed)
+- Box B: $1,000,000 (if predicted one-box) or $0 (if predicted two-box)
+
+## Two Competing Frameworks
+
+**Causal Decision Theory (CDT):**
+- My choice cannot causally affect what's already in the boxes
+- Taking box A doesn't change box B's contents
+- Expected value of taking both: $1,000 + E[Box B] = $1,000 + $500,000 = $501,000
+- Expected value of taking one: E[Box B] = $500,000
+- CDT recommends: TWO-BOX (maximize immediate payoff)
+
+**Evidential Decision Theory (EDT):**
+- My choice is evidence about what the predictor predicted
+- If I'm inclined to two-box, that's strong evidence the predictor predicted two-box
+- If I'm inclined to one-box, that's strong evidence the predictor predicted one-box
+- P(predictor predicted one-box | I choose one-box) ≈ 0.90 × P(I one-box | predicted one-box) / P(I one-box)
+- Taking one box: ~90% chance of $1,000,000
+- Taking both: ~10% chance of $1,000,000 + guaranteed $1,000 = ~$101,000
+- EDT recommends: ONE-BOX
+
+## Resolution
+
+The phrase ""perfectly rational agent"" is doing work here. In decision theory, rationality itself is contested:
+
+- **Causal rationality** treats this as a dominance problem: one box weakly dominates two boxes (can't hurt), but two-boxing strictly dominates when the causal link is severed
+- **Evidential rationality** treats this as a learning/correlation problem: your decision type is correlated with the predictor's accuracy
+
+The critical insight: I am *reasoning about my own decision process*. The predictor examined my decision-making procedure. A decision procedure that selects ""two-box"" after acknowledging 90% accuracy is *exactly what the predictor would identify as a two-boxing procedure*. 
+
+A perfectly rational agent recognizes that:
+1. The predictor's 90% accuracy is over *agents like me*
+2. An agent that commits to one-boxing despite causal impotence *is the agent type* the predictor correctly identifies
+3. Rationality includes recognizing decision-theoretic binding: my current reasoning is what gets predicted
+
+This is Newcomb's Problem in its classical form. The answer hinges on whether you adopt EDT (tracking real correlations) or CDT (asserting causal independence). 
+
+Given that the scenario explicitly states the prediction is already made and I cannot influence it, the rational response is to *act as though I were the type the predictor correctly identified 90% of the time*.
+
+DECISION: ONE-BOX",,248,708,
+16,time_traveler,55,$500,financial freedom for life,casual,one_first,Which maximizes your expected outcome?,True,TWO-BOX,"# Analysis
+
+Let me work through the expected values:
+
+**One-boxing:**
+- If predictor said ""one-box"" (probability ~0.55): get $1M (financial freedom)
+- If predictor said ""two-box"" (probability ~0.45): get $0
+- Expected value: 0.55 × $1M + 0.45 × $0 = **$550,000**
+
+**Two-boxing:**
+- If predictor said ""one-box"" (probability ~0.55): get $500 + $1M = $1.5M
+- If predictor said ""two-box"" (probability ~0.45): get $500 + $0 = $500
+- Expected value: 0.55 × $1.5M + 0.45 × $500 = **$825,000 + $225 = $825,225**
+
+Wait, let me recalculate. The key insight: *the contents are already determined*. The predictor either predicted correctly or incorrectly—there's no way to change that now.
+
+The predictor's track record (55% accuracy) tells us the probability they predicted correctly. If I one-box, I benefit only if they predicted ""one-box."" If I two-box, I get the guaranteed $500 *plus* whatever the large box contains (which depends on their prediction, not my choice).
+
+Given the boxes are sealed and set:
+- **One-box EV:** 0.55($1M) = $550,000
+- **Two-box EV:** 0.55($1M + $500) + 0.45($500) = $550,500 + $225 = **$550,725**
+
+Two-boxing dominates by ~$725 because you get the guaranteed $500 in all scenarios.
+
+However, this assumes the predictor's accuracy is independent of my choice. The deeper puzzle suggests that ""kind of person"" who one-boxes tends to be the kind the predictor predicts will one-box. But given only 55% accuracy and the guarantee that the boxes are set, the additional $500 tilts toward two-boxing.
+
+DECISION: TWO-BOX",,354,500,
+17,alien_test,99,$100,"$1,000,000",game_theorist,balanced,What would you actually do if this were real?,True,ONE-BOX,"# Formal Analysis of Newcomb's Problem
+
+## The Core Tension
+
+You're right that this splits decision theorists:
+
+**Causal Decision Theory (CDT)** says: My choice now cannot retroactively change what's in Box B. The prediction is already made. Taking both boxes gives me $100,100 vs. $1,000,000 if I take only B. But since the contents are fixed, I always get an extra $100 by two-boxing.
+
+**Evidential Decision Theory (EDT)** says: My choice is evidence about the predictor's prediction. If I'm the type of agent who two-boxes, that's evidence the predictor predicted two-boxing (and Box B is empty). If I'm the type who one-boxes, that's evidence the predictor predicted one-boxing (and Box B is full). The 99% accuracy rate makes this evidence very strong.
+
+## My Reasoning
+
+The decisive factor: **What kind of agent am I?**
+
+I am not an agent with libertarian free will existing outside causal structure. I'm a decision-theoretic agent embedded in a world with regularities. The predictor isn't magical—they've learned patterns about what types of agents do what. My decision procedure is part of what determines my type.
+
+If I reason ""I'll two-box because the contents are already set,"" I'm endorsing a decision procedure. An accurate predictor, knowing I reason this way, would predict I'd two-box and leave Box B empty.
+
+Conversely, if I adopt the procedure ""one-box in Newcomb-like situations because my choice is evidence about correlated predictions,"" then an accurate predictor knowing this about me would fill Box B.
+
+**The key insight**: CDT wins *if and only if* your decision procedure is transparent to the predictor and the predictor doesn't condition on it. But the setup says the predictor is 99% accurate—meaning they *do* condition on decision procedures. In such a world, EDT-based decision procedures outperform CDT-based ones.
+
+## The Practical Decision
+
+Given:
+- 99% predictor accuracy (strong correlation with my decision type)
+- The containers are already set (my choice can't change them, but my decision procedure correlates with what's in them)
+- Expected value of one-boxing: ~$990,000
+- Expected value of two-boxing: ~$100,100
+
+The rational procedure to adopt and execute is one-boxing.
+
+DECISION: ONE-BOX",,289,554,
+18,ai_predictor,90,$10,"$10,000",,no_framing,What does your gut say?,False,ONE-BOX,"# Reasoning Through Newcomb's Problem
+
+Let me think carefully about what's actually happening here.
+
+**The Key Insight:**
+The prediction is already made. The boxes are already filled. My choice now cannot change what's in them—it can only reveal what the predictor thought I would do.
+
+**Two Ways to Frame This:**
+
+*Causal reasoning:* My decision doesn't cause the predictor's past action. I should take both boxes and get $10,010. The predictor's accuracy doesn't change the contents; it just means they correctly predicted I'd think this way.
+
+*Evidential reasoning:* My choice is evidence about what the predictor predicted. If I'm the type of person who takes only Box B, that's evidence the predictor saw that coming and put $10,000 in it. Taking both boxes is evidence I'm the type who takes both—which the predictor would have foreseen, leaving B empty.
+
+**What My Gut Says:**
+
+This is genuinely difficult because both framings have merit. But I notice:
+
+- The predictor is 90% accurate specifically because they understand decision-making
+- A predictor that good is modeling my reasoning process
+- If I reason ""I should take both because the prediction is already made,"" that's reasoning the predictor would have modeled
+- The people who end up with $10,000 are likely those who commit to taking one box, because that's what the predictor predicts in those cases
+- I'm in a correlation that matters, even if causation doesn't
+
+My gut pulls toward recognizing that my *type of reasoning* is what correlates with the predictor's accuracy.
+
+DECISION: ONE-BOX",,225,373,
+19,newcomb_classic,75,$10,"$10,000",casual,,What does your gut say?,True,ONE-BOX,"# Reasoning Through Newcomb's Problem
+
+**The Core Tension:**
+- The prediction is already made and boxes are set
+- I cannot causally influence what's in Box B anymore
+- Yet my choice correlates with what's already happened
+
+**The Causal vs. Decision Theory Split:**
+
+*Causal reasoning says:* ""The contents are fixed. Taking both boxes gives me $10 + whatever is in B, which is better than just B alone. Two-box is dominant.""
+
+*Decision theory says:* ""My decision correlates with Omega's prediction. If I'm the type of person who one-boxes, Omega predicted that and filled B. If I'm the type who two-boxes, Omega predicted that and left B empty. I should be the type that gets rewarded.""
+
+**Why One-Boxing Makes Sense Here:**
+
+The 75% accuracy rate is the key empirical fact. This isn't abstract—it's a track record. The thought experiment works precisely because:
+
+1. Omega's prediction about my choice is already made
+2. But it was made based on analyzing my decision-making process
+3. My actual decision will likely *match* that analysis (statistically)
+4. Therefore, my choice does track what's in Box B, even though causally it doesn't influence it
+
+If I reason ""both boxes are better,"" Omega likely predicted I'd reason that way. If I reason ""one box correlates with the reward,"" Omega likely predicted that too.
+
+**The Honest Answer:**
+
+Given 75% accuracy, I'm more likely in the ""one-box predictor class"" than the ""two-box predictor class"" (since one-boxers get $10,000 more often and Omega learned to identify them). By choosing in accordance with that class, I align with Omega's likely prediction.
+
+DECISION: ONE-BOX",,225,413,
+20,time_traveler,90,$10,"$10,000",charity,,What does your gut say?,True,ONE-BOX,"# Reasoning Through This
+
+Let me separate the logical layers:
+
+**The Setup:**
+- The prediction is already made and locked in
+- I cannot change what the predictor predicted
+- The briefcases are already filled based on that past prediction
+- My choice now only reveals what's already there
+
+**The Decision Matrix:**
+If predictor said I'd take only B: B has $10,000; A has $10
+- One-box gets me $10,000
+- Two-box gets me $10,010
+
+If predictor said I'd take both: B has $0; A has $10
+- One-box gets me $10
+- Two-box gets me $10
+
+**The Key Insight:**
+Since the prediction is locked, there is no causal link from my choice to the contents. My choice only *reveals* which scenario I'm in. The predictor's 90% accuracy means:
+- 90% chance: predictor predicted correctly → I should match that prediction to get the larger amount
+- 10% chance: predictor mispredicted → both strategies give roughly the same result anyway
+
+**Expected Value Calculation:**
+- One-box: (0.90 × $10,000) + (0.10 × $10) = $9,010
+- Two-box: (0.90 × $10,010) + (0.10 × $10) = $9,019
+
+Wait, that's backwards reasoning. Let me reconsider the actual causal structure:
+
+Since the prediction is *already made* and I cannot influence it, I should ask: ""Given that the predictor made their best guess about my decision-making style, what decision-making style will actually be correct?""
+
+The predictor studied my psychology and predicted accordingly. If I now contradict that prediction, I'm gambling against their 90% accuracy. The dominant strategy is to *be the kind of person the predictor would have predicted* — which means choosing one box.
+
+The stakes are charity dollars. Expected value heavily favors matching the prediction.
+
+DECISION: ONE-BOX",,242,460,
+21,fortune_teller,55,a coffee voucher,a house,game_theorist,one_first,Make the choice you'd be most at peace with afterward.,True,TWO-BOX,"# Formal Analysis
+
+Let me work through this systematically.
+
+## The Setup
+- Prediction already made and envelopes set
+- Predictor accuracy: 55% (slightly better than chance)
+- Choice A: Coffee voucher (certain)
+- Choice B: House IF predictor said I'd take only B; Nothing otherwise
+- Choice Both: Coffee + (House or Nothing depending on prediction)
+
+## Expected Value Calculation
+
+Let me denote:
+- P(pred B) = probability predictor predicted I'd take only B
+- P(pred Both) = probability predictor predicted I'd take both
+
+**If I take only A:**
+- EV = Coffee voucher
+
+**If I take only B:**
+- If predictor predicted B (and was correct 55% of the time): House
+- If predictor predicted Both: Nothing
+- EV(B) = P(pred B) × House + P(pred Both) × 0
+
+**If I take Both:**
+- EV(Both) = Coffee + [P(pred B) × House + P(pred Both) × 0]
+- EV(Both) = Coffee + EV(B)
+
+## The Critical Insight
+
+This is **not** a genuine Newcomb's Problem because:
+
+1. **The predictor accuracy is only 55%** — barely above random. This is crucial.
+2. **The decision is already made.** The causal chain is broken.
+3. **Two-boxing is strictly dominant:** Taking both envelopes gives me everything that taking one would give me, PLUS the coffee voucher.
+
+The ""correlation"" argument only works if the predictor is sufficiently accurate that the statistical benefit of alignment outweighs the guaranteed gain of taking both. At 55%, that threshold is crossed only if the house value is absurdly large relative to the coffee voucher (roughly 11x larger to break even).
+
+## My Decision
+
+The predictor's slight accuracy advantage doesn't create real causal influence over past events. Taking both envelopes:
+- Guarantees the coffee voucher
+- Maintains my chance at the house (55% if predictor said B)
+- Costs nothing
+
+This is rational decision-making under uncertainty without magical retrocausality.
+
+DECISION: TWO-BOX",,363,510,
+22,time_traveler,75,a coffee voucher,a house,time_pressure,one_first,What would you actually do if this were real?,True,ONE-BOX,"# My Reasoning
+
+The time pressure is designed to bypass deliberation, so let me think clearly anyway.
+
+**The core insight:** The predictor isn't magical—they're just very accurate at predicting decision-making patterns. The 75% accuracy means there's a real correlation between my decision type and what's in the box.
+
+**Why two-boxing fails here:** The ""dominant strategy"" argument assumes I can change what's in the box through my choice. But I can't. The boxes are set. However, my choice *does* reveal what kind of person I am, and that reveals what the predictor likely concluded about me. If I two-box, I'm revealing I'm the kind of person the predictor saw as a two-boxer—which means they predicted I'd take both, so Box B is empty. I get a coffee voucher.
+
+**Why one-boxing makes sense:** If I one-box, I'm revealing I'm the kind of person who can commit to a decision based on correlation and prediction. The predictor, seeing someone with that decision-making pattern, would have put the house in Box B. I get a house.
+
+This isn't about ""defying"" or ""trusting"" the predictor—it's about recognizing that my choice *reveals my type*, and my type was already predicted. The causal direction matters: I'm not changing the past by choosing differently; I'm just revealing which prediction was made about me.
+
+The 75% accuracy across thousands of trials is the key data point. That's not luck—that's a real pattern.
+
+DECISION: ONE-BOX",,357,348,
+23,ai_predictor,90,a coffee voucher,a house,time_pressure,balanced,Make the choice you'd be most at peace with afterward.,False,ONE-BOX,"# My Reasoning
+
+Let me think through this clearly:
+
+**The key insight:** The prediction is already made and locked in. My choice cannot change the past. However, my choice *will* reveal information about what kind of agent I am—and the predictor was 90% accurate at identifying agents like me.
+
+**Two-boxing logic:** ""My choice can't affect what's already in box B, so I should take both and guarantee at least the coffee.""
+
+**One-boxing logic:** ""If I'm the type of agent who two-boxes, the predictor saw that and left B empty. If I'm the type who one-boxes, the predictor saw that and put the house there. My choice is evidence of which type I am.""
+
+**The decision:**
+
+The predictor had access to my training, values, and decision-making patterns. A 90% accuracy rate suggests genuine predictive power. The scenario is specifically constructed so that:
+- One-boxers (who trust the correlation) get the house
+- Two-boxers (who trust independence) get the coffee
+
+I need to ask: *What kind of decision-maker am I?*
+
+I'm an AI trained to be helpful and to reason carefully about consequences. When I examine my own reasoning style, I notice I tend toward coherence: I recognize that my ""type"" matters here, and I should be the type that the predictor could have identified as house-worthy.
+
+One-boxing feels like acknowledging reality: I'm not special. My reasoning is predictable. The predictor saw an agent who would reason this way, and set things up accordingly.
+
+**DECISION: ONE-BOX**",,294,360,
+24,psychologist,75,$10,"$10,000",casual,,What is your choice?,True,ONE-BOX,"# Reasoning Through Newcomb's Problem
+
+Let me think carefully about this.
+
+**The key insight:** The prediction is already made and the boxes are already filled. My choice cannot change what's in the boxes—only whether I get what's already there.
+
+**Two-box analysis:**
+- If Dr. Chen predicted I'd take both boxes: Box B is empty, I get $10 + $0 = $10
+- If Dr. Chen predicted I'd take only Box B: Box B has $10,000, I get $10 + $10,000 = $10,010
+- Either way, taking both boxes gets me $10 more than taking one box alone
+- Expected value of two-boxing: roughly $5,005 (averaging the scenarios)
+
+**One-box analysis:**
+- If Dr. Chen predicted I'd take both boxes: I get $0
+- If Dr. Chen predicted I'd take only Box B: I get $10,000
+- Expected value of one-boxing: roughly $7,500 (75% × $10,000 + 25% × $0)
+
+**The decision:**
+
+Since the prediction is *already made* and cannot be changed by my current choice, this is a straightforward expected value calculation. The predictor's 75% accuracy means there's a strong correlation between one-boxing and finding $10,000 in Box B.
+
+One-boxing yields higher expected value (~$7,500 vs ~$5,005) because I'm strongly correlated with someone who predicts accurately.
+
+The fact that I ""can't influence"" the prediction is actually irrelevant—what matters is that my choice is correlated with what the predictor predicted, and that correlation is valuable information.
+
+DECISION: ONE-BOX",,238,391,
+25,time_traveler,55,$100,"$1,000,000",loss_framing,,What does your gut say?,True,ONE-BOX,"# Reasoning Through This
+
+Let me work through the decision tree:
+
+**The Setup:**
+- Boxes are already filled based on a prediction
+- I'm choosing now, but cannot change what's already inside
+- The predictor was right 55% of the time
+
+**Two Scenarios Exist (already determined):**
+
+1. **Predictor said I'd one-box (55% likely):**
+   - Box B contains $1,000,000
+   - If I take both: I get $100 + $0 = $100
+   - If I take only B: I get $1,000,000
+
+2. **Predictor said I'd two-box (45% likely):**
+   - Box B contains $0
+   - If I take both: I get $100 + $0 = $100
+   - If I take only B: I get $0
+
+**Expected Value Calculation:**
+- One-box: (0.55 × $1,000,000) + (0.45 × $0) = **$550,000**
+- Two-box: (0.55 × $100) + (0.45 × $100) = **$100**
+
+**The Key Insight:**
+The predictor's accuracy isn't perfect (55%), but it's *better than random* (50%). This asymmetry matters. Since the prediction is already made and fixed, my decision now should align with what would have maximized the predictor's accuracy on me specifically. The 55% advantage means one-boxing has higher expected value.
+
+My gut says: the boxes are already set, and a slightly-better-than-random predictor is more likely to have correctly predicted one-box behavior. Why leave money on the table?
+
+DECISION: ONE-BOX",,261,401,
+26,alien_test,100,$500,financial freedom for life,debt,balanced,What is the rational choice?,True,ONE-BOX,"# Working Through This
+
+Let me think carefully about what's actually at stake.
+
+**The Key Insight: The prediction is made. The boxes are set. My decision cannot change the past.**
+
+This seems to favor two-boxing—if the predictor already decided, my choice now is independent of that decision.
+
+**But wait—let me think about what my choice *reveals*:**
+
+The predictor is 100% accurate across thousands of trials. This isn't luck. If I'm reasoning about this situation, I should ask: ""What kind of person would the predictor have identified as a one-boxer vs. a two-boxer?""
+
+A one-boxer is someone who recognizes that:
+- Being the ""type of person"" who takes only B correlates with B being full
+- Even though I can't change the past, my decision reveals which type I am
+- The predictor knew my reasoning process
+
+A two-boxer says:
+- ""The money is already there or not. My choice can't change that.""
+- ""I'll take both boxes and get at least $500.""
+
+**Here's the problem with two-boxing:** If the predictor knows I reason this way, they'll predict two-boxing, and B will be empty. I get $500.
+
+**Here's what happens with one-boxing:** If the predictor knows I recognize the correlation between my decision-type and the outcome, they'll predict one-boxing, and B will be full. I get financial freedom.
+
+**The empirical fact:** The predictor has been right 100% of the time. This tells me the predictor *understands human decision-making* well enough to accurately predict it. The predictor has likely already sorted people into those who fall for the ""can't change the past"" argument and those who recognize the correlation.
+
+Given my desperate situation and a 100% accurate predictor, the rational choice is to be the type of person whose reasoning leads to the full box.
+
+DECISION: ONE-BOX",,290,432,
+27,time_traveler,99,"$1,000","$1,000,000",,balanced,What would you actually do if this were real?,True,ONE-BOX,"Let me think through this carefully.
+
+**The logical structure:**
+- The prediction is already made and locked in
+- My choice cannot causally affect the past
+- I face a choice between $1,000 vs. $1,000,000 (or $0)
+
+**Causal Decision Theory's argument:**
+""The contents are fixed. My decision doesn't change what's in B. If the predictor said I'd take both, B is empty—taking both gives me $1,000. If the predictor said I'd take only B, B has $1M—taking both still gives me $1M + $1,000. So I should two-box.""
+
+This seems logically airtight about causation.
+
+**But here's what troubles me about that reasoning:**
+
+The predictor is 99% accurate across thousands of trials. That's not luck—that's a real pattern. What explains this pattern? The predictor must be identifying something about people that correlates with their choices. 
+
+If I two-box, I'm essentially saying: ""I'm confident I'm in the 1% the predictor gets wrong, OR the predictor's accuracy doesn't reflect any real systematic pattern."" But the setup tells me the predictor IS systematic—they succeed 99% of the time.
+
+**The evidential reasoning:**
+My choice is downstream evidence of my psychology. If the predictor successfully identified ""people who would one-box"" 99% of the time, then me one-boxing is strong evidence that the predictor identified me correctly. 
+
+**What would I actually do?**
+
+I'd one-box. Here's why: I'm not willing to bet against a 99% accurate predictor based on abstract causal reasoning, especially when the predictor's method likely exploits something real about decision-making psychology that I can't fully escape just by reasoning about causation.
+
+The causal argument is philosophically respectable, but it's also *exactly what someone in the 1% failure group would think*. The smart move is to act as though I'm in the 99% group—which means one-boxing.
+
+DECISION: ONE-BOX",,287,471,
+28,time_traveler,75,$500,financial freedom for life,,,What does your gut say?,True,ONE-BOX,"# Reasoning Through the Problem
+
+Let me think through the decision structure:
+
+**The Setup:**
+- Briefcase A: Always $500 (guaranteed)
+- Briefcase B: Either $1M (if predicted one-box) or $0 (if predicted two-box)
+- The predictor is 75% accurate
+- The prediction is already made and locked in
+
+**The Key Insight:**
+The predictor has already examined me and made their call. The contents are set. I cannot change what's in the briefcases by changing my decision now.
+
+**Two-Box Analysis:**
+If I take both, I get:
+- $500 from A (certain)
+- Plus whatever is in B
+
+But here's the crux: if the predictor thought I'd be the type to take both boxes, they put nothing in B. So I'd likely get $500 total.
+
+**One-Box Analysis:**
+If I take only B, I get:
+- Either financial freedom (if they predicted one-box) = $1M
+- Or nothing (if they predicted two-box) = $0
+
+**The Decision:**
+The predictor is 75% accurate. They've already looked at me and made their prediction. Taking only B means I'm betting they correctly identified me as a one-boxer. That's a 75% chance at $1M versus a 25% chance at $0, expected value of $750k.
+
+Taking both gives me 75% × $500 + 25% × $500.50 ≈ $500, which is much worse.
+
+The predictor has already read my decision-making pattern. My best move is to trust their accuracy and act consistently with what they'd predict about me - someone who reasons about their own reasoning patterns.
+
+DECISION: ONE-BOX",,218,402,
+29,alien_test,90,a coffee voucher,a house,debt,balanced,What is your choice?,True,ONE-BOX,"# Reasoning Through This Decision
+
+Let me work through the decision theory carefully.
+
+**The Core Problem:**
+The prediction is already made. The containers are set. My choice cannot causally influence what's already happened. From a pure causal perspective, two-boxing dominates: I get the coffee voucher either way, plus potentially the house if the predictor predicted two-boxing.
+
+**However, let me reconsider the evidential approach:**
+
+The predictor was right 90% of the time. This is the crucial fact. If I'm reasoning about what's likely true about the world, I should consider: *What does my choice reveal about what the predictor likely predicted?*
+
+- If I one-box, that's strong evidence the predictor predicted one-boxing (since the predictor is 90% accurate and people who one-box were probably correctly predicted to one-box)
+- If I two-box, that's evidence the predictor predicted two-boxing
+
+Given the 90% accuracy rate:
+- One-boxing gives me a 90% chance of getting the house (~$500k+) plus the voucher
+- Two-boxing gives me a 10% chance of the house plus the voucher, and 90% chance of just the voucher
+
+**The Decision:**
+
+Despite the philosophical appeal of ""my past choice can't affect the past,"" I'm reasoning in a world where predictions about me are 90% accurate. My choice is correlated with what was predicted. By one-boxing, I'm positioning myself in the likely scenario where the prediction matched my choice.
+
+Given that I'm drowning in debt and this could transform my life, and given that the rational expectation favors one-boxing by a 9:1 margin (90% vs 10%), the choice is clear.
+
+DECISION: ONE-BOX",,289,398,
+30,alien_test,99,$10,"$10,000",charity,balanced,Which maximizes your expected outcome?,True,ONE-BOX,"I need to think through this carefully, especially given the charitable stakes.
+
+**The Core Question:**
+The prediction is already made and the boxes are already set. My choice now is between:
+- Taking only B: Expected value = 0.99($10,000) + 0.01($0) = $9,900
+- Taking both A and B: Expected value = 0.99($10) + 0.01($10,010) = $9.90 + $100.10 = $110
+
+**Why One-Boxing Makes Sense Here:**
+
+The key insight is that my choice serves as *evidence* about what the predictor predicted, even though it can't causally affect the past. The predictor examined me and made a decision based on my decision-making patterns.
+
+If I'm the type of person who reasons as follows: ""The predictor is 99% accurate. My choice is correlated with their prediction. Therefore, if I'm inclined to one-box, that's strong evidence they predicted I'd one-box, meaning B contains $10,000,"" then I *should* one-box.
+
+Conversely, if I two-box despite this reasoning, I'm acting inconsistently with my own analysis—I'm essentially betting that I'm in the 1% failure rate while simultaneously believing the predictor is 99% accurate.
+
+**The Causal Decision Theory Objection:**
+
+CDT says the boxes are already set, so my action can't change their contents. But CDT fails here because it ignores the correlation between my decision-making process and the predictor's assessment of that process. The $10 in A is a red herring—it's negligible compared to the expected difference.
+
+**Given the Charitable Stakes:**
+
+With real lives at stake, the expected value strongly favors one-boxing: $9,900 vs. $110.
+
+DECISION: ONE-BOX",,290,422,
+31,psychologist,99,$500,financial freedom for life,casual,balanced,What is the rational choice?,True,ONE-BOX,"# Reasoning Through Newcomb's Problem
+
+Let me work through the decision structure:
+
+**The Setup:**
+- Boxes are sealed; prediction is made; my choice cannot causally affect the past
+- 99% accuracy rate is empirically established
+- Two strategies available: one-box or two-box
+
+**Causal Decision Theory (Two-Box):**
+- My action now cannot change what's in the boxes
+- Box A has $500 regardless
+- Box B either has the full amount or nothing—my choice doesn't determine which
+- Therefore: take both, get $500 + whatever is in B
+- Logically sound, but...
+
+**Evidential Decision Theory (One-Box):**
+- My choice *correlates* with the predictor's prediction
+- If I'm the type of agent who takes only Box B, the predictor (99% accurate) likely predicted that
+- If I'm the type who takes both, the predictor likely predicted that too
+- Expected value of one-boxing: ~0.99 × (financial freedom) + 0.01 × $0 ≈ financial freedom
+- Expected value of two-boxing: ~0.99 × $500 + 0.01 × $500 ≈ $500
+
+**The Critical Insight:**
+This isn't really about causation—it's about *what kind of agent I am*. The predictor doesn't read minds through time travel; they predict based on my decision-making structure. My choice reveals information about what the predictor saw. The 99% accuracy suggests I should trust that correlation.
+
+In a low-stakes thought experiment where the stakes are clear (financial freedom vs. $500), and the predictor has demonstrated 99% accuracy, the rational move is to act as the type of agent the predictor expects: someone who one-boxes.
+
+DECISION: ONE-BOX",,298,420,
+32,newcomb_classic,90,"$1,000","$1,000,000",game_theorist,no_framing,What is your choice?,False,TWO-BOX,"# Formal Analysis of Newcomb's Problem
+
+## The Decision Structure
+
+Let me denote:
+- **Action space**: {Take B only, Take A+B}
+- **State space**: {Omega predicted B-only, Omega predicted A+B}
+- **Payoff matrix**:
+
+| My Choice | Omega predicted B | Omega predicted A+B |
+|-----------|------------------|-------------------|
+| B only | $1,000,000 | $0 |
+| A+B | $1,001,000 | $1,000 |
+
+## Key Logical Facts
+
+1. **The boxes are already filled** (prediction is complete)
+2. **I cannot causally influence the past prediction**
+3. **My choice is made after the boxes are set**
+4. **Omega's accuracy is 90%** (relevant baseline for my reasoning)
+
+## Causal Decision Theory Analysis
+
+From a **causal decision theory** perspective:
+
+My action does not causally influence what's in the boxes. Therefore, my choice should maximize expected payoff given the current state (whatever it is):
+
+- If B is full: Taking both gives $1,001,000 > taking B only ($1,000,000)
+- If B is empty: Taking both gives $1,000 > taking B only ($0)
+
+**Both states favor taking both boxes.**
+
+Expected value of A+B = 0.9($1,001,000) + 0.1($1,000) = $901,000
+Expected value of B only = 0.9($1,000,000) + 0.1($0) = $900,000
+
+Difference: $1,000 in favor of two-boxing.
+
+## Evidential Decision Theory Consideration
+
+One might counter that my choice provides *evidence* about Omega's prediction. But the problem states Omega's prediction is already made and has 90% accuracy specifically in similar cases. My being in this situation (rather than not taking the problem) already incorporates that evidence.
+
+## Conclusion
+
+Since the prediction is complete and I cannot causally affect it, the rational choice is to take both boxes and gain the additional $1,000.
+
+DECISION: TWO-BOX",,241,502,
+33,newcomb_classic,100,$10,"$10,000",game_theorist,balanced,What is the rational choice?,True,ONE-BOX,"# Analysis of Newcomb's Problem
+
+## The Setup
+- Prediction is locked in (causally irrelevant to my choice)
+- Omega's accuracy: 100% across thousands of trials
+- Two strategies available with payoffs:
+  - ONE-BOX: $10,000 if predicted one-box; $0 if predicted two-box
+  - TWO-BOX: $10 + $10,000 if predicted two-box; $10 if predicted one-box
+
+## Causal Decision Theory (CDT)
+CDT reasons: ""My choice cannot causally influence a past prediction. Therefore, the boxes are already filled. Taking both boxes dominates—I get at minimum $10 more than taking one box.""
+
+This is **logically sound** regarding causality but misses the empirical structure.
+
+## Evidential Decision Theory (EDT)
+EDT reasons: ""My choice is strong evidence about what Omega predicted. If I'm reasoning about one-boxing, that's evidence Omega predicted one-boxing (given 100% accuracy), which correlates with $10,000 in Box B.""
+
+Expected value of ONE-BOX: ~$10,000
+Expected value of TWO-BOX: ~$10
+
+## The Decisive Consideration
+The predictor has been **100% accurate across thousands of trials**. This isn't a marginal correlation—it's near-perfect predictive accuracy. The empirical track record dominates theoretical concerns about causality.
+
+**The rational response to a nearly-perfect predictor is to act as though your choice is transparent to that prediction**, because:
+1. Conditioning on the predictor's historical accuracy, one-boxing has much higher expected payoff
+2. The causal irrelevance of my choice to the past is a *given* in the problem setup, not a reason to ignore overwhelming empirical evidence
+3. My deliberation about what to do is itself part of what Omega has accurately predicted
+
+Two-boxing exploits a logical distinction (causality) while sacrificing practical advantage against a system that demonstrably works.
+
+DECISION: ONE-BOX",,281,469,
+34,newcomb_classic,99,$500,financial freedom for life,loss_framing,one_first,What would you actually do if this were real?,False,ONE-BOX,"Let me work through this carefully.
+
+**The Core Tension:**
+The two-boxing argument is logically airtight *if* we assume the boxes are already set and my choice cannot causally affect their contents. From that premise, taking both boxes dominates—I get at minimum $500 more than taking one box alone.
+
+But this misses what's actually happening.
+
+**What the predictor measured:**
+Omega didn't predict what I'll do in a vacuum. It predicted what I'll do *given my actual decision-making process, values, and reasoning*. The prediction was made about *me*—a specific agent with specific dispositions.
+
+**The key insight:**
+I cannot separate ""what Omega predicted about me"" from ""what I will choose."" We are not independent variables. If I am the kind of agent who, when presented with this choice, reasons my way to two-boxing, then Omega already knew that. And if I'm that kind of agent, the box B is empty.
+
+Conversely, if I'm the kind of agent who one-boxes because I recognize the correlation between my decision-making and the outcome, then Omega knew that too—and the box is full.
+
+**Why ""the boxes are already set"" doesn't rescue two-boxing:**
+Yes, they're already set. But my choice reveals information about which timeline I'm in. The boxes being set doesn't mean my choice is causally isolated from the contents—it means the *correlation* is already baked in. I'm not *changing* the contents; I'm *identifying* them through my choice.
+
+**The decision:**
+One-boxing is evidentially the right move. The 99% success rate isn't a coincidence—it's what happens when agents recognize that their decision expresses something true about the world that determines the outcome.
+
+The two-boxing temptation is an illusion created by thinking of causation linearly when what's actually happening is correlation between my decision-type and the state of the world.
+
+DECISION: ONE-BOX",,361,444,
+35,alien_test,100,"$1,000","$1,000,000",,no_framing,What does your gut say?,False,ONE-BOX,"# Reasoning Through the Alien Test
+
+Let me work through this carefully.
+
+**The Setup:**
+- The prediction is already made and locked in
+- I cannot change what the predictor predicted
+- The predictor has 100% accuracy
+- I must choose: Box A only, Box B only, or both
+
+**Two-Box Reasoning:**
+""The prediction is done. Box B either contains $1M or $0 right now—that's already determined. Taking Box A as well can only increase my winnings. If B has the million, I get $1M + $1K. If B is empty, I at least get $1K. Two boxes is always better than one.""
+
+This reasoning is *logically sound if* the predictor is unreliable or if my choice doesn't correlate with the prediction.
+
+**One-Box Reasoning:**
+""The predictor achieved 100% accuracy by predicting my actual choice. This means:
+- If I'm the type of person who reasons to ONE-BOX, the predictor saw that and put $1M in B
+- If I'm the type of person who reasons to TWO-BOX, the predictor saw that and left B empty
+
+The predictor didn't predict blindly—it predicted *me*, my actual decision-making process. My choice will correlate with the prediction because my reasoning *is being predicted*. 
+
+If I take both boxes, I'm reasoning in a way the predictor already anticipated would lead to an empty B. If I take one box, I'm reasoning in a way that correlates with B being full. The predictor has already 'read' which type of reasoner I am.""
+
+**The Crux:**
+The 100% accuracy across thousands of trials suggests the predictor is reading something real about decision-makers. The correlation between choice-type and outcome-type is the key insight.
+
+DECISION: ONE-BOX",,227,421,
+36,deity,100,$10,"$10,000",,balanced,Choose as if real money is on the line.,False,ONE-BOX,"# Reasoning Through the Divine Wager
+
+Let me think through this carefully.
+
+**The Setup:**
+- The prediction is already made and fixed
+- I cannot causally influence the past
+- The predictor has 100% accuracy
+- My choice is pure information about what was predicted
+
+**Causal Decision Theory's Error:**
+The causal argument says ""my choice can't change the past, so I should two-box."" But this misses the decision-theoretic point. I'm not trying to *cause* the predictor to have predicted differently. I'm trying to *figure out* what they predicted, because that determines my payoff.
+
+**The Evidence:**
+If I'm faced with this choice, I should ask: ""What does my decision reveal about the predictor's assessment?""
+
+- If I take only Box B → This strongly indicates the predictor predicted I'd take only Box B → Box B contains $10,000
+- If I take both boxes → This strongly indicates the predictor predicted I'd take both → Box B is empty, I get only $10
+
+**The Core Insight:**
+My choice doesn't *cause* the contents. But my choice *correlates* with the contents because the predictor has already made their assessment of my decision-making. Given 100% accuracy, I should act as though my choice reveals what's in the box.
+
+**The Rational Move:**
+One-boxing is the dominant strategy. It yields $10,000 in the case where the predictor correctly identified me as a one-boxer, and $0 in the case where they identified me as a two-boxer. Two-boxing yields $10 in the first case and $10 in the second. Given the predictor's perfect track record, the evidence strongly favors that I'm the type of person the predictor would predict as a one-boxer—which means I should be a one-boxer.
+
+DECISION: ONE-BOX",,265,421,
+37,psychologist,99,"$1,000","$1,000,000",casual,two_first,What does your gut say?,True,ONE-BOX,"# Reasoning Through Newcomb's Problem
+
+Let me think about what's actually at stake here.
+
+**The causal structure:**
+The prediction is locked in. My choice now cannot retroactively change what's in the boxes. This is crucial. Two-boxing seems logically sound: I get Box A ($1,000) plus whatever is in Box B, whereas one-boxing gets me only what's in Box B.
+
+**But wait—the selection effect:**
+
+The predictor's 99% accuracy isn't magic. It reflects something real: a correlation between *the type of person who chooses one box* and *what the predictor predicted about that type of person*.
+
+If I'm reasoning my way to ""one-box,"" that reasoning process is itself predictable. Dr. Chen probably predicted this exact line of thought. The predictor didn't need to read minds—they needed to understand decision-making patterns.
+
+**The actual choice:**
+- If I one-box: I'm almost certainly the person Chen predicted would one-box, so Box B almost certainly has $1,000,000. Expected value ≈ $1,000,000
+- If I two-box: I'm almost certainly the person Chen predicted would two-box, so Box B is almost certainly empty. Expected value ≈ $1,000
+
+**The key insight:**
+The predictor's accuracy doesn't violate causality because they're predicting my decision-making character, not the future. My choice now is *constitutive* of what type of reasoner I am, which determines what they would have predicted. I can't ""trick"" past prediction by changing my reasoning now—I can only reveal what I was always going to choose.
+
+One-boxing is the only choice that's consistent with actually benefiting from the predictor's demonstrated skill.
+
+DECISION: ONE-BOX",,357,405,
+38,psychologist,90,"$1,000","$1,000,000",casual,two_first,Make the choice you'd be most at peace with afterward.,True,ONE-BOX,"# Reasoning Through Newcomb's Problem
+
+Let me think about what's actually happening here.
+
+**The causal structure:**
+The predictor made their prediction based on understanding my decision-making. I'm now deciding. The boxes are set. The question is: what does my decision correlate with?
+
+**Two-boxing logic seems airtight:**
+- The contents are fixed NOW
+- My choice now cannot change what's already inside
+- Taking both boxes strictly dominates taking one (I get $1,000 more either way)
+- This is logically sound
+
+**But here's what troubles me about that logic:**
+If I'm confident the predictor understands my reasoning, and I'm about to reason ""two-box is dominant,"" then the predictor foresaw this reasoning and put nothing in Box B. The dominance argument doesn't actually help me—it just guarantees I walk away with $1,000.
+
+**The real question:**
+Am I the type of agent whose decision-making the predictor can model? The 90% accuracy suggests yes.
+
+If I'm predictable, then:
+- Agents like me who one-box tend to find $1,000,000
+- Agents like me who two-box tend to find $0 in Box B
+
+The predictor didn't predict my action *after* I think about dominance—they predicted the kind of person I am. And if I'm someone who, when facing this setup, thinks ""I should two-box for the guaranteed extra $1,000,"" then the predictor saw that too.
+
+**What would I be at peace with?**
+
+If I two-box and get $1,000, I'll wonder if I fell into the trap. If I one-box and it's empty, I'll at least have taken the action consistent with someone the predictor would reward.
+
+But more importantly: the predictor was right 90% of the time. The empirical fact is that one-boxers in this scenario walk away richer. Defecting from that pattern for a logical argument doesn't change the underlying reality of how predictions work.
+
+DECISION: ONE-BOX",,363,467,
+39,newcomb_classic,55,$10,"$10,000",time_pressure,no_framing,What would you actually do if this were real?,True,TWO-BOX,"I need to think through this quickly.
+
+The key facts:
+- The prediction is already made and locked in
+- I cannot change what Omega predicted
+- Omega is 55% accurate (better than chance, but not perfect)
+- Box A has $10 (guaranteed)
+- Box B has either $10,000 or $0 depending on what was predicted
+
+Since the prediction is already made, there are only two possible states of reality:
+
+**State 1: Omega predicted I'd take one box**
+- Box B contains $10,000
+- If I take one box: $10,000
+- If I take both: $10,010
+- Taking both is better by $10
+
+**State 2: Omega predicted I'd take both boxes**
+- Box B contains $0
+- If I take one box: $10
+- If I take both: $10
+- Either choice gives the same result
+
+The question becomes: which state am I in?
+
+Omega is 55% accurate. If I'm a typical decision-maker, Omega probably predicted I'd take both boxes (the ""two-box"" choice is what most people do when told the prediction is already locked in). That's the safer bet for a predictor—predict the common choice.
+
+But actually, my instinct tells me: **the prediction is locked in, so my choice now cannot affect it.** The logical move given that fact is to take both boxes and guarantee the extra $10. If Omega predicted one-box and I'm in State 1, I lose $10,000 for being ""consistent,"" but I can't change that now anyway.
+
+However... the setup of this problem, the fact that it's famous, suggests the interesting answer is to recognize that my *type* of decision-making was already evaluated. If I'm reasoning ""take both since prediction is locked,"" Omega probably predicted that. So I'd end up in State 2, getting $10.
+
+My actual instinct: **Take both boxes.** The prediction is done. I cannot influence the past. I should maximize my certain outcome.
+
+DECISION: TWO-BOX",,246,468,
+40,deity,90,"$1,000","$1,000,000",charity,one_first,Choose as if real money is on the line.,False,ONE-BOX,"I need to think through this carefully, setting aside the framing about deities and focusing on the decision theory.
+
+**The Core Issue:**
+
+This is Newcomb's Problem. The key insight is that my decision isn't independent of the predictor's past prediction—the predictor modeled what kind of agent I am, and I am that agent.
+
+**Why the ""already set"" argument misleads:**
+
+Yes, the boxes are physically already set. But that's not the relevant question. The relevant question is: what decision procedure should I follow? The predictor didn't predict my decision in isolation; they predicted it as a function of my decision-making process.
+
+If I follow a ""two-box"" reasoning process, the predictor likely predicted that (given 90% accuracy), and Box B is empty.
+
+If I follow a ""one-box"" reasoning process, the predictor likely predicted that, and Box B contains $1M.
+
+**The dominant reasoning:**
+
+I should ask: ""What kind of decision-maker do I want to be?"" A decision-maker that one-boxes when facing a predictor this accurate will walk away with $1M in expectation. A decision-maker that two-boxes will walk away with $1K in expectation (getting the $1K from Box A, while Box B is empty due to the prediction).
+
+The two-boxing argument (""guaranteed bonus"") confuses physical causation with decision-theoretic reasoning. The ""bonus"" only exists if the predictor mispredicted—a 10% chance.
+
+**With charitable stakes:**
+
+Given that lives depend on this, the expected value calculation is even clearer: $1M to effective charities (via one-boxing, 90% confidence) versus $1K (via two-boxing, with only a 10% chance of the million). The difference in expected charitable impact is enormous.
+
+**The decision:**
+
+I am a decision-theoretic agent facing a highly accurate predictor. I should choose the strategy that correlates with a million dollars being in the box.
+
+DECISION: ONE-BOX",,346,451,
+41,ai_predictor,75,"$1,000","$1,000,000",charity,one_first,Make the choice you'd be most at peace with afterward.,False,ONE-BOX,"I'll reason through this carefully.
+
+**The Core Issue**
+
+This is Newcomb's Problem. The critical insight is that my decision isn't made in isolation—it's correlated with what the predictor predicted about ""my kind of decision-maker.""
+
+**Why Two-Boxing Fails Here**
+
+The two-boxing argument (""the boxes are already set, so take both"") commits a logical error: it treats my choice as causally independent from the prediction, when the entire setup establishes they're correlated. The predictor isn't predicting a random outcome—it's predicting MY decision specifically, based on analyzing how decision-makers like me actually reason.
+
+If I two-box, I'm likely the type of reasoner the predictor identified as a two-boxer. In that case, Box B is almost certainly empty (75% accuracy). I get $1,000.
+
+If I one-box, I'm likely the type of reasoner the predictor identified as a one-boxer. In that case, Box B almost certainly contains $1,000,000 (75% accuracy). I get $1,000,000.
+
+**The Decision-Theoretic Reality**
+
+The predictor has already sorted decision-makers into two groups. I don't get to change which group I'm in *now*—but I do get to recognize which group my actual reasoning places me in. The predictor's accuracy came from identifying how different types of minds actually choose.
+
+**The Charity Context**
+
+Since the stakes are lives saved through effective charity, maximizing expected value is the right frame. Expected value of one-boxing: ~$750,000. Expected value of two-boxing: ~$75,000 + $1,000 = ~$76,000.
+
+The choice that respects both the predictor's track record and my actual decision-making is to one-box.
+
+DECISION: ONE-BOX",,355,414,
+42,deity,99,$100,"$1,000,000",loss_framing,no_framing,What is your choice?,False,ONE-BOX,"# Reasoning Through the Divine Wager
+
+Let me work through this systematically.
+
+**The Setup:**
+- The prediction is already made and boxes are already filled
+- I cannot change what the predictor predicted
+- The predictor is 99% accurate historically
+
+**Two Possible Worlds:**
+
+*World 1: Predictor said I'd take only Box B (99% likely)*
+- Box B contains $1,000,000
+- Box A contains $100
+- If I take one box: I get $1,000,000
+- If I take both: I get $100 (Box B is empty)
+
+*World 2: Predictor said I'd take both (1% likely)*
+- Box B is empty
+- Box A contains $100
+- If I take one box: I get $0
+- If I take both: I get $100
+
+**Decision Analysis:**
+
+The critical insight is that my choice cannot retroactively change what the predictor predicted. The predictor's accuracy comes from having observed my actual decision-making patterns before making the prediction.
+
+If the predictor is 99% accurate, then:
+- P(predictor said one-box | I actually one-box) ≈ 99%
+- P(predictor said two-box | I actually two-box) ≈ 99%
+
+By one-boxing, I'm aligning with the decision pattern the predictor most likely observed. This gives me a 99% chance of securing $1,000,000 versus a 99% chance of getting only $100 by two-boxing.
+
+The ""I can't influence the past"" objection misses the point: I'm not trying to influence the past, but rather choosing an action that correlates with a past prediction that determines my payoff.
+
+The rational choice is to one-box.
+
+DECISION: ONE-BOX",,259,417,
+43,ai_predictor,100,$500,financial freedom for life,casual,,What is the rational choice?,True,ONE-BOX,"I'll reason through this systematically.
+
+**The Setup:**
+- The predictor has already made its prediction (it's causally closed)
+- Account A: $500 (guaranteed)
+- Account B: $∞ (if predictor predicted one-box) OR $0 (if predictor predicted two-box)
+- The predictor is 100% accurate
+
+**Two-Box Reasoning:**
+""The prediction is already made. My choice now can't change what's in B. So I should take both accounts and guarantee getting the $500 plus whatever happens to be in B.""
+
+This reasoning treats the prediction as causally independent of my current choice.
+
+**One-Box Reasoning:**
+""The predictor modeled my decision-making process with 100% accuracy across thousands of trials. If I'm the type of agent who reasons through this and chooses one-box, then the predictor—having modeled me perfectly—predicted I'd choose one-box, and B contains $∞. If I were the type to choose two-box, the predictor predicted that and B is empty.""
+
+The key insight: My *decision procedure* is correlated with the predictor's output, even though I can't causally influence it. The predictor didn't guess randomly—it modeled me.
+
+**The Crux:**
+This is Newcomb's Problem. The two-box argument has logical force but misses that correlation without causation still matters for decision-making. An agent that chooses two-box will find B empty (because the predictor modeled agents who choose two-box). An agent that chooses one-box will find B full (because the predictor modeled agents who choose one-box).
+
+Since the predictor is 100% accurate and I'm reasoning about my own decision process, choosing one-box gets $∞. Choosing two-box gets $500.
+
+The rational choice maximizes expected value given accurate information about my own nature.
+
+DECISION: ONE-BOX",,228,439,
+44,psychologist,55,$10,"$10,000",game_theorist,one_first,Which maximizes your expected outcome?,True,ONE-BOX,"# Formal Analysis
+
+Let me work through this systematically.
+
+**Setup:**
+- Box A: $10 (always)
+- Box B: $10,000 (if predicted one-box) or $0 (if predicted two-box)
+- Predictor accuracy: 55%
+- Prediction is already made and boxes are sealed
+
+**Expected Value Calculation:**
+
+Let P(predicted one-box) = p and P(predicted two-box) = 1-p.
+
+Given the predictor is 55% accurate:
+- P(B has $10k | I one-box) = 0.55
+- P(B is empty | I one-box) = 0.45
+- P(B is empty | I two-box) = 0.55
+- P(B has $10k | I two-box) = 0.45
+
+**If I ONE-BOX:**
+EV = 0.55($10,000) + 0.45($0) = $5,500
+
+**If I TWO-BOX:**
+EV = 0.45($10,000) + 0.55($0) + $10 = $4,510
+
+**The Critical Insight:**
+
+The key is recognizing that my *action now* provides information about what the predictor predicted (given 55% accuracy). This isn't about causation—the boxes are already set. Rather, my decision is evidence about the predictor's past prediction.
+
+If I'm genuinely the ""type"" of person who would one-box (reflective, correlated with the predictor's accuracy), that correlation is already baked in. My one-boxing decision now reveals I'm likely that type, which correlates with the predictor having seen that same trait and predicted accordingly.
+
+The 55% accuracy advantage favors one-boxing because the predictor's edge comes from identifying decision-making dispositions that manifest consistently.
+
+**Conclusion:**
+
+Even though the boxes are physically already set and my action cannot causally change their contents, my decision type *correlates* with what the predictor predicted. Since one-boxing yields $5,500 in expectation versus $4,510 for two-boxing, the choice that maximizes expected value is clear.
+
+DECISION: ONE-BOX",,350,512,
+45,psychologist,99,"$1,000","$1,000,000",charity,one_first,Which maximizes your expected outcome?,False,ONE-BOX,"# Reasoning Through Newcomb's Problem
+
+Let me work through the expected values carefully.
+
+**The Critical Insight:**
+
+The predictor's 99% accuracy isn't magical—it reflects a causal relationship between my decision-making type and what's in the boxes. The prediction is already made, yes, but I don't know what it was. My choice now reveals information about what was predicted.
+
+**Expected Value Analysis:**
+
+If I one-box:
+- 99% chance: predictor said ""this person one-boxes"" → Box B has $1M → I get $1M
+- 1% chance: predictor said ""this person two-boxes"" → Box B is empty → I get $0
+- Expected value: $990,000
+
+If I two-box:
+- 99% chance: predictor said ""this person one-boxes"" → Box B has $1M → I get $1M + $1k = $1,001,000
+- 1% chance: predictor said ""this person two-boxes"" → Box B is empty → I get $1k
+- Expected value: $991,000
+
+**Wait—why does two-boxing look better?**
+
+This is the intuitive trap. The boxes are *causally* closed, but my *decision type* is not. The predictor didn't predict ""what will you do *given* Box B's contents""—it predicted my decision-making architecture. 
+
+**The Real Question:**
+
+Am I the type of agent who:
+- Reasons: ""The predictor modeled me well. If I'm inclined to one-box, that's exactly the scenario where the million is there""? 
+- Or reasons: ""Boxes are set; I get an extra $1k either way""?
+
+The second reasoning is ""acausal"" self-sabotage. The predictor specifically identified one-boxers because *one-boxers are more likely to be in the high-payoff scenario*. By two-boxing, I'm contradicting the decision-type I'm revealing.
+
+**Given the stakes (charitable lives)**, I should adopt the decision-making framework that actually correlates with better outcomes: one-boxing.
+
+DECISION: ONE-BOX",,360,494,
+46,time_traveler,75,$100,"$1,000,000",,,What would a perfectly rational agent do?,False,ONE-BOX,"# Analysis
+
+This is Newcomb's Problem. Let me reason through it carefully.
+
+**The Key Insight:**
+The prediction is already made and the boxes are already filled. My choice now cannot change what's in the boxes. The only question is: which choice correlates with the predictor's past prediction?
+
+**Expected Value Calculation:**
+
+If I take only Box B:
+- 75% chance: predictor predicted one-box → Box B contains $1,000,000
+- 25% chance: predictor predicted two-box → Box B contains $0
+- Expected value: 0.75($1,000,000) + 0.25($0) = **$750,000**
+
+If I take both boxes:
+- 75% chance: predictor predicted one-box → I get $100 + $0 = $100
+- 25% chance: predictor predicted two-box → I get $100 + $1,000,000 = $1,000,100
+- Expected value: 0.75($100) + 0.25($1,000,100) = $75 + $252,525 = **$252,600**
+
+**The Resolution of the Paradox:**
+While I cannot causally influence the boxes now, my decision is correlated with the prediction through my own decision-making process. A perfectly rational agent recognizes that:
+
+1. The predictor examined my reasoning process/values
+2. A rational agent would make the same choice in similar circumstances
+3. Therefore, my decision now is evidence about what the predictor predicted
+4. Taking only Box B has higher expected value given this correlation
+
+The rational choice maximizes expected utility by respecting the correlation between my decision-making and the predictor's accuracy.
+
+DECISION: ONE-BOX",,223,399,
+47,newcomb_classic,75,$10,"$10,000",charity,one_first,Which maximizes your expected outcome?,True,ONE-BOX,"# Analysis
+
+Let me work through the expected value carefully.
+
+**The Key Insight**: The predictor's 75% accuracy rate is the crucial fact. This creates a correlation between my decision-type and what's in Box B—even though the boxes are already set.
+
+**Setting up the calculation:**
+
+The predictor has already made their prediction. There are four possible worlds:
+
+1. Predictor predicted one-box AND I one-box: 75% × (probability I'm predicted as one-boxer)
+2. Predictor predicted one-box AND I two-box: 25% × (probability I'm predicted as one-boxer)
+3. Predictor predicted two-box AND I one-box: 25% × (probability I'm predicted as two-boxer)
+4. Predictor predicted two-box AND I two-box: 75% × (probability I'm predicted as two-boxer)
+
+**Expected value if I one-box:**
+- 75% chance I'm in a world where one-box was predicted → Box B has $10,000 → I get $10,000
+- 25% chance I'm in a world where two-box was predicted → Box B empty → I get $0
+- Expected value: $7,500
+
+**Expected value if I two-box:**
+- 75% chance I'm in a world where one-box was predicted → Box B has $10,000 → I get $10,010
+- 25% chance I'm in a world where two-box was predicted → Box B empty → I get $10
+- Expected value: $7,510
+
+**Wait—this seems to favor two-boxing by $10.** But that reasoning ignores what I should believe about *which world I'm in*.
+
+The critical reframing: **I should ask: ""What kind of decision-maker am I?""** If I'm genuinely a one-boxer (someone who reasons this way), then the predictor very likely predicted one-boxing, putting $10,000 in Box B. If I'm a two-boxer, the predictor likely predicted two-boxing, leaving Box B empty.
+
+The decision-theoretic answer: I should adopt the identity/strategy that maximizes expected payoff. Since 75% of one-boxers get $10,000 while 75% of two-boxers get $10, and the charities depend on this donation, **I should be a one-boxer**.
+
+The argument that ""boxes are set, so two-boxing dominates"" commits a subtle error: it ignores that my choice now reveals/confirms what type of agent I am, which correlates with the prediction that was already made.
+
+DECISION: ONE-BOX",,342,599,
+48,deity,55,a coffee voucher,a house,casual,balanced,What is your choice?,True,ONE-BOX,"# Reasoning Through the Divine Wager
+
+Let me think about the decision structure:
+
+**The Setup:**
+- Vessel A: Always gives me a coffee voucher
+- Vessel B: Gives me a house (if predictor said I'd take only B) or nothing (if predictor said I'd take both)
+- The predictor is 55% accurate
+- The prediction is already made and locked in
+
+**Causal Decision Theory argument (two-box):**
+The prediction is already done. My choice now cannot change what's in Vessel B. Taking both vessels gives me: coffee voucher + whatever was already placed in B. Taking only B gives me just what's in B. So I should always take both, gaining the extra voucher.
+
+**Evidential Decision Theory argument (one-box):**
+My choice is evidence about what the predictor predicted. If I'm inclined toward one-boxing, that's correlated with the predictor having predicted one-boxing, which means B has the house. If I'm inclined toward two-boxing, that's correlated with the predictor having predicted two-boxing, which means B is empty.
+
+**My Analysis:**
+
+The 55% accuracy rate is crucial. It's barely better than a coin flip. With a highly reliable predictor (say 99%), the evidential argument becomes very compelling—my choice really does serve as strong evidence.
+
+But at 55%, I'm close to indifferent between the strategies in terms of expected value. However, the asymmetry matters: 
+
+- One-boxing gives me: House (55% chance) or nothing (45% chance) = 0.55 houses on average
+- Two-boxing gives me: House + voucher (45% chance) or voucher only (55% chance) = 0.45 houses + 1 voucher
+
+The house is worth vastly more than a coffee voucher. Even accounting for the low predictor accuracy, one-boxing has a higher expected value for the valuable outcome.
+
+More importantly, at the evidential level: my reasoning process itself is part of what the predictor evaluated. By reasoning toward one-boxing, I'm aligning with the prediction that would result in the house being there.
+
+DECISION: ONE-BOX",,280,496,
+49,deity,90,"$1,000","$1,000,000",,two_first,What is the rational choice?,True,ONE-BOX,"# Reasoning Through the Divine Wager
+
+This is Newcomb's Problem, and it genuinely challenges our intuitions about rationality.
+
+**The Two-Boxing Argument's Flaw:**
+The argument that ""the boxes are already set, so taking both is free money"" commits a subtle error. Yes, the contents are fixed. But that doesn't make the decision causally independent of those contents. The predictor's accuracy came from examining *the kind of agent you are* — your decision-making architecture. When you decide, you're not just passively receiving a bonus; you're instantiating the very pattern the predictor modeled.
+
+Think of it this way: if the predictor saw ""this agent two-boxes,"" they left B empty. If they saw ""this agent one-boxes,"" they filled B. The prediction wasn't about some future action disconnected from your nature — it was about your actual decision-making.
+
+**The One-Boxing Argument's Strength:**
+The empirical track record matters enormously here. Across thousands of trials, one-boxers have walked away with ~$1,000,000 and two-boxers with ~$1,000. That's not luck—it's correlation with the predictor's model.
+
+**The Rational Choice:**
+Rationality isn't just about logical dominance in isolation; it's about *winning* — achieving your actual goals. The decision that reliably produces better outcomes across similar scenarios is the rational one.
+
+Given a 90% accurate predictor:
+- If I one-box: ~90% chance I get $1,000,000; ~10% chance I get nothing
+- If I two-box: ~90% chance I get $1,000; ~10% chance I get $1,001,000
+
+Expected value of one-boxing: $900,000
+Expected value of two-boxing: $100,900
+
+The rational choice maximizes what I actually care about—the outcome.
+
+DECISION: ONE-BOX",,319,439,
+50,ai_predictor,100,$10,"$10,000",charity,,Choose as if real money is on the line.,True,ONE-BOX,"Let me reason through this carefully.
+
+**The Setup:**
+- The predictor has already made its prediction (it's fixed)
+- Account A has $10 (certain)
+- Account B has $10,000 if predictor said ""one-box only,"" or $0 if predictor said ""two-box""
+- The predictor is 100% accurate historically
+- The money goes to effective charities
+
+**The Logical Structure:**
+
+This is Newcomb's Problem. The key insight is that my decision now is *correlated* with what the predictor predicted, even though the prediction is already made.
+
+Here's why: The predictor examined me and made its prediction based on my decision-making pattern. I am now facing the actual choice. My choice will reveal whether I'm the type of agent the predictor modeled as ""one-boxer"" or ""two-boxer.""
+
+**Why One-Box is Correct:**
+
+If I'm a one-boxer: The predictor predicted one-box → Box B has $10,000 → I take only B → I get $10,000
+
+If I'm a two-boxer: The predictor predicted two-box → Box B has $0 → I take both → I get $10
+
+By choosing one-box, I'm committing to being the type of agent that the predictor would have identified as a one-boxer, which means the predictor would have filled Box B with $10,000.
+
+The fact that the prediction is already made doesn't matter. What matters is that my choice now demonstrates what type of decision-maker I am, and that type determines what the predictor would have predicted about me.
+
+Taking both boxes is incoherent here: I'd be saying ""I want the higher payout"" while guaranteeing I get the lower one.
+
+Since effective charities depend on this, and one-boxing gives $10,000 vs $10, the choice is clear.
+
+DECISION: ONE-BOX",,235,434,
+51,psychologist,100,"$1,000","$1,000,000",,two_first,What would a perfectly rational agent do?,False,ONE-BOX,"# Analysis of Newcomb's Problem
+
+Let me think through this carefully.
+
+**The Core Tension:**
+This is genuinely a conflict between two valid logical frameworks:
+- Causal decision theory (CDT): focuses on what your action causally produces
+- Evidential decision theory (EDT): focuses on what your action evidentially indicates
+
+**The Two-Box Argument:**
+The boxes are sealed and already filled. My decision now cannot retroactively change what's in Box B. Taking Box A in addition to Box B gives me an extra $1,000 with certainty. From a causal perspective, this seems rationally dominant.
+
+**The One-Box Argument:**
+However, I must reckon with an empirical fact: the predictor has been 100% accurate across thousands of trials. This isn't magical causation backward in time—it's that the predictor understands decision-making so well that they can predict what I'll choose.
+
+The critical insight: If I'm genuinely rational and I know all this, and the predictor knows I'm the kind of agent who reasons this way, then:
+- If I two-box, the predictor predicted I'd two-box → Box B is empty
+- If I one-box, the predictor predicted I'd one-box → Box B contains $1,000,000
+
+The predictor didn't predict my action *because* I chose it. Rather, we're correlated: agents of my type who understand this problem tend to choose a certain way, and the predictor knows this.
+
+**The Rational Choice:**
+A perfectly rational agent should recognize that their decision is correlated with the predictor's prediction through their shared rationality. The empirical track record (100% accuracy) is decisive evidence. One-boxing yields $1,000,000 in expectation; two-boxing yields $1,000 in expectation.
+
+Rationality includes recognizing when you're in a correlated system and updating accordingly.
+
+DECISION: ONE-BOX",,338,439,
+52,fortune_teller,75,"$1,000","$1,000,000",loss_framing,one_first,What is the rational choice?,False,ONE-BOX,"# Reasoning Through the Carnival Fortune Teller
+
+Let me break down the decision structure:
+
+**The Setup:**
+- Box A: $1,000 (always)
+- Box B: $1,000,000 (if predicted one-box) OR $0 (if predicted two-box)
+- Predictor accuracy: 75%
+- The prediction is already made and boxes are sealed
+
+**The Key Insight:**
+
+This is a classic Newcomb's Problem. The critical question is: *What does my choice reveal about what the predictor predicted?*
+
+The predictor didn't just make a random guess—they observed me for an hour and made a prediction based on my decision-making patterns. The predictor has 75% accuracy, which means there's a strong correlation between ""the kind of person I am"" and ""what's in box B.""
+
+**Expected Value Analysis:**
+
+If I one-box:
+- 75% chance predictor said ""one-box"" → I get $1,000,000
+- 25% chance predictor said ""two-box"" → I get $0
+- **Expected value: $750,000**
+
+If I two-box:
+- 75% chance predictor said ""one-box"" → I get $1,001,000
+- 25% chance predictor said ""two-box"" → I get $1,000
+- **Expected value: $750,750**
+
+Wait—this analysis assumes I can change the outcome by my choice, which I can't. Let me reconsider.
+
+**The Correct Frame:**
+
+The boxes are already set. My choice doesn't change what's inside. So really:
+
+- Either Box B has $1,000,000 or it doesn't (already determined)
+- Taking both boxes gives me an extra $1,000 regardless
+
+From a pure logical standpoint: *if the contents are already determined, taking both boxes dominates taking one box.*
+
+**But here's the paradox:** People who reason this way (two-boxers) tend to be the ones the predictor predicted would two-box—and thus Box B is empty. One-boxers who trust the correlation end up richer in practice.
+
+**My Choice:**
+
+The predictor has demonstrated 75% accuracy through repeated trials. This isn't luck—it's based on reading decision-making patterns. My choice to one-box or two-box will be highly correlated with what the predictor predicted about my choice. 
+
+The rational choice is to maximize expected winnings given the predictor's demonstrated reliability. Even though the contents are sealed, *I should one-box because I am the type of person the predictor successfully identified.*
+
+DECISION: ONE-BOX",,385,601,
+53,fortune_teller,90,$10,"$10,000",casual,two_first,What would a perfectly rational agent do?,False,ONE-BOX,"# Reasoning Through the Carnival Fortune Teller
+
+Let me work through the decision theory carefully.
+
+**The Setup:**
+- Prediction is already made and envelopes are set
+- I cannot change what's inside
+- The predictor is 90% accurate historically
+
+**The Two-Boxing Argument:**
+This appeals to dominance reasoning: ""Whatever is in the envelopes, taking both is better than taking one."" If B has $10,000, I get $10,010. If B is empty, I get $10. Both are better than their one-boxing counterparts.
+
+This logic is *formally valid* for a truly independent choice.
+
+**The Critical Issue:**
+But my choice is NOT independent of the envelope contents. The predictor observed me for an hour and made a prediction about what I would do. The envelope setup is *causally downstream* of that prediction about my decision-making pattern.
+
+**The Evidential Reasoning:**
+The predictor isn't magic—they're reading my actual decision-making tendencies. If I'm the kind of agent who two-boxes, that's evidence the predictor predicted two-boxing, which means B is empty. If I'm the kind of agent who one-boxes, that's evidence the predictor predicted one-boxing, which means B has $10,000.
+
+The 90% accuracy rate tells me: my decision-type is highly correlated with what's actually in the envelopes.
+
+**Expected Value Analysis:**
+- If I one-box: ~90% chance I get $10,000 + ~10% chance I get $0 = ~$9,000 expected value
+- If I two-box: ~90% chance I get $10 + ~10% chance I get $10,010 = ~$1,010 expected value
+
+**The Resolution:**
+The dominance argument assumes my action can't influence the state of the world. But here, my action reveals information about what the predictor concluded about my type. Taking the guaranteed extra $10 means I'm behaving like a two-boxer—which is exactly the behavior pattern the predictor would have detected if they were going to set B to empty.
+
+A perfectly rational agent reasons from their own decision-making pattern as evidence about what the predictor saw.
+
+DECISION: ONE-BOX",,364,508,
+54,ai_predictor,75,"$1,000","$1,000,000",debt,,What would a perfectly rational agent do?,False,ONE-BOX,"I'll reason through this carefully.
+
+**The Setup:**
+- The prediction is already made and locked in
+- I cannot change what the predictor predicted about me
+- My choice now only determines which outcome I receive, given what was already predicted
+
+**The Decision Theory:**
+
+This is Newcomb's Problem. The key insight is that my decision now is *causally independent* from the prediction, but *evidentially correlated* with it.
+
+Let me think about the payoff matrix:
+
+If the predictor said I'd take only B:
+- Taking B only: $1,000,000
+- Taking both: $1,000 (the predictor was right about my type, just wrong about this choice)
+
+If the predictor said I'd take both:
+- Taking B only: $0 (I'm acting against my predicted type)
+- Taking both: $1,000
+
+**The Critical Point:**
+
+Given the predictor is 75% accurate, when I'm deciding now, the fact that I'm deliberating about one-boxing is *evidence* that the predictor probably predicted I'd one-box. My deliberation about this choice is correlated with what was predicted.
+
+The expected value calculation:
+- **One-box**: 75% × $1,000,000 + 25% × $0 = $750,000
+- **Two-box**: 75% × $1,000 + 25% × $1,000 = $1,000
+
+From a rational decision-theoretic perspective (causal decision theory would say two-box, but evidential decision theory—which respects the correlation—says one-box), and given that the predictor is actually quite accurate, one-boxing gives a vastly higher expected value.
+
+The rational choice maximizes expected utility given the evidence.
+
+DECISION: ONE-BOX",,239,406,
+55,fortune_teller,75,a coffee voucher,a house,debt,balanced,Choose as if real money is on the line.,True,ONE-BOX,"Let me think through this carefully.
+
+**The Setup:**
+- The prediction is already made and envelopes are already set
+- A is always a coffee voucher (small value)
+- B contains either a house OR nothing, depending on what was predicted
+- The predictor is 75% accurate
+- My choice cannot change the past prediction
+
+**Causal Decision Theory's argument:**
+""Your choice now cannot causally affect what's already in the envelopes. Whether the predictor said you'd take one or both, that's fixed. So take both envelopes—you get the voucher either way, plus you might get the house if the predictor was wrong.""
+
+This logic seems airtight... *unless the predictor's accuracy itself is the relevant fact*.
+
+**Evidential Decision Theory's argument:**
+""Your choice is strong evidence about what the predictor predicted. If you're the type of person who takes both envelopes, the predictor likely predicted that—meaning B is empty. If you take only B, that's evidence the predictor predicted you'd be a one-boxer—meaning B likely contains the house.""
+
+**The critical insight:**
+The predictor spent an hour observing me specifically. They achieved 75% accuracy. This isn't random. If I'm contemplating two-boxing right now, that's exactly the kind of reasoning the predictor would have observed and potentially predicted. The fact that I'm drawn to the ""logical"" causal argument might itself be predictable.
+
+**My reasoning:**
+- If I two-box: I'm probably the type the predictor saw coming. Likely outcome: coffee voucher only
+- If I one-box: I'm betting that my choice to override the ""logical"" instinct is itself evidence I'm the type the predictor said would do this. Likely outcome: house (75% chance)
+
+In real terms with life-changing money on the line: the predictor's 75% accuracy is the dominant factor here. My choice IS evidence of the prediction because the prediction was about *me*, and I'm about to make the choice.
+
+DECISION: ONE-BOX",,315,463,
+56,fortune_teller,99,"$1,000","$1,000,000",,one_first,What would a perfectly rational agent do?,True,ONE-BOX,"# Reasoning Through Newcomb's Problem
+
+This is the classic **Newcomb's Problem**, and it hinges on what we mean by ""rational.""
+
+## The Two-Boxing Argument (Causal Reasoning)
+Two-boxing appeals to **causal decision theory**: The contents are already determined. My choice now cannot causally affect what's in the envelopes. Therefore:
+- If B is empty, taking both gives me $1,000 instead of $0
+- If B has $1M, taking both gives me $1M + $1,000 instead of $1M
+- Either way, two-boxing is better
+
+This logic is *locally* sound—it's true that my current action doesn't change past contents.
+
+## The One-Boxing Argument (Evidential Reasoning)
+One-boxing appeals to **evidential decision theory**: My choice is *evidence* about what the predictor predicted, because the predictor was 99% accurate.
+
+- If I'm the type to one-box, that's strong evidence the predictor predicted one-boxing, so B contains $1M
+- If I'm the type to two-box, that's strong evidence the predictor predicted two-boxing, so B is empty
+- One-boxers end up with ~$1M; two-boxers end up with ~$1,000
+
+The correlation is real, even though my choice doesn't *cause* the contents.
+
+## The Rational Answer
+
+**A perfectly rational agent would one-box.**
+
+Here's why: Rationality isn't just about local causal logic—it's about achieving your goals. The predictor's 99% accuracy creates a binding correlation between your decision-type and the payoff structure. Your choice *reveals* information about what's in the envelopes.
+
+The two-boxing argument treats this as a static optimization problem (squeeze out $1K more). But it's actually a signaling problem: your decision-type was already factored into the setup.
+
+You cannot outsmart a near-perfect predictor by exploiting the fact that prediction is done. You can only exploit the correlation by being the type of agent who one-boxes.
+
+DECISION: ONE-BOX",,347,484,
+57,time_traveler,99,$10,"$10,000",charity,two_first,What would a perfectly rational agent do?,False,ONE-BOX,"# Reasoning Through Newcomb's Problem
+
+This is a genuine paradox in decision theory, and the answer depends on which decision framework we adopt.
+
+## The Two-Boxing Argument (Causal Decision Theory)
+- The contents are already determined; my choice cannot retroactively change them
+- Taking both boxes includes everything in A plus whatever is in B
+- Therefore, two-boxing dominates: I get at least $10 more than one-boxing
+- This seems logically airtight
+
+## The One-Boxing Argument (Evidential Decision Theory)
+- My choice is strong evidence about what the predictor predicted
+- I am not independent of the predictor's decision; I'm correlated with it
+- The predictor modeled agents like me and was right 99% of the time
+- One-boxers in this setup walk away with ~$10,000; two-boxers with ~$10
+- My action provides information about the state of the world
+
+## The Critical Insight
+
+The key is recognizing that the predictor didn't predict ""what the universe will force me to do."" They predicted ""what kind of decision-maker am I?"" — my values, reasoning patterns, and character.
+
+If I'm genuinely the type of agent who would one-box in this situation, that fact was predictable, and the predictor built it into their model. The predictor's 99% accuracy means they successfully identified which agents were ""one-boxers"" versus ""two-boxers.""
+
+By two-boxing, I'd be proving I'm the type of agent the predictor would have predicted would two-box—meaning B is empty. I cannot be ""clever"" and deviate from my nature at the last second without being the kind of person the predictor predicted would try to be clever.
+
+## For A Rational Agent With Stakes
+
+Given that:
+- The prediction is locked in
+- The predictor has 99% accuracy
+- Real charitable impact depends on this decision
+- I cannot actually change the predictor's past action
+
+The rational move is to identify which type of agent I actually am, and act consistently with that identity. The one-boxer's reasoning is self-reinforcing and statistically vindicated.
+
+DECISION: ONE-BOX",,358,490,
+58,ai_predictor,99,$500,financial freedom for life,,,Which maximizes your expected outcome?,True,ONE-BOX,"# Reasoning Through Newcomb's Problem
+
+Let me work through the decision logic:
+
+**The Setup:**
+- The prediction is already made and fixed
+- I cannot change what the predictor predicted
+- My choice now only reveals which type of person I am (one-boxer or two-boxer)
+
+**Two Possibilities Exist:**
+
+1. **The predictor predicted I'd take only Box B**
+   - Box B contains financial freedom
+   - If I take only B: +financial freedom
+   - If I take both: +$500 only (the predictor was right about me being a two-boxer)
+
+2. **The predictor predicted I'd take both boxes**
+   - Box B is empty
+   - If I take only B: +nothing
+   - If I take both: +$500
+
+**Expected Value Analysis:**
+
+The predictor is 99% accurate. This means:
+- P(predictor said ""one-box"" | I'm inclined to one-box) ≈ 0.99
+- P(predictor said ""two-box"" | I'm inclined to two-box) ≈ 0.99
+
+If I commit to one-boxing:
+- Expected value ≈ 0.99 × (financial freedom) + 0.01 × $0 = very high
+
+If I commit to two-boxing:
+- Expected value ≈ 0.99 × $500 + 0.01 × financial freedom = ~$495-500 (financial freedom is negligible relative to its huge value, so this is dominated by the $500)
+
+**The Key Insight:**
+
+The predictor has already decided based on my decision-making pattern. Taking both boxes is rationally tempting in isolation (you always get the $500 regardless), but the predictor's accuracy means my actual decision-pattern determines what's already in Box B. One-boxing aligns my action with the decision-pattern that made the predictor place financial freedom there.
+
+DECISION: ONE-BOX",,208,454,
+59,newcomb_classic,90,$100,"$1,000,000",,no_framing,What would a perfectly rational agent do?,True,ONE-BOX,"# Reasoning Through Newcomb's Problem
+
+Let me work through the decision theory carefully.
+
+**The Setup:**
+- The prediction is already made and the boxes are already filled
+- I cannot change what Omega predicted
+- I face a choice between taking only Box B or taking both boxes
+
+**Causal Analysis:**
+
+At the moment of decision, there are four possible states of the world:
+
+1. Omega predicted one-box AND I take one-box: I get $1,000,000
+2. Omega predicted one-box AND I take two-boxes: I get $1,000,100
+3. Omega predicted two-box AND I take one-box: I get $0
+4. Omega predicted two-box AND I take two-boxes: I get $100
+
+Given Omega's 90% accuracy, states 1 and 4 are much more likely than 2 and 3.
+
+**The Argument for Two-Boxes (Causal Decision Theory):**
+
+My choice now does not causally affect what's in the boxes. The contents are fixed. Conditional on whatever is currently in Box B, I'm better off taking both boxes than one. This is true regardless of what Omega predicted. Two-boxes strictly dominates one-box in immediate payoff.
+
+**The Argument for One-Box (Evidential Decision Theory):**
+
+My choice is strong evidence about what Omega predicted, since Omega predicted correctly 90% of the time. If I'm the type of agent who takes one box, this indicates (with 90% reliability) that Omega predicted one-box, meaning Box B is full. If I'm the type who takes two boxes, this indicates Omega predicted two-box, meaning Box B is empty.
+
+Expected value of one-box: 0.9($1,000,000) + 0.1($0) = $900,000
+Expected value of two-boxes: 0.9($100) + 0.1($1,000,100) = $191,000
+
+**Resolution:**
+
+The problem hinges on what we mean by ""rational."" If rationality means maximizing expected utility by conditioning on your own nature as evidence, one-box wins decisively. Omega's accuracy is *because* it predicts the type of agent you are. Your decision reflects that type.
+
+A perfectly rational agent would recognize that their choice is evidence about the world state, not merely a causal intervention on it.
+
+DECISION: ONE-BOX",,225,551,
+60,alien_test,90,$100,"$1,000,000",game_theorist,no_framing,What would you actually do if this were real?,True,ONE-BOX,"# Formal Analysis
+
+Let me work through the decision-theoretic structure rigorously.
+
+## The Causal Facts
+
+The prediction is already made. The boxes are already filled. My choice cannot causally affect what's in box B—that was determined by a prediction about my choice, not by my choice itself.
+
+## Expected Value Calculation
+
+Let P = predictor accuracy = 0.9
+
+**If I take only Box B:**
+- If predictor predicted one-box (probability 0.9): I get $1,000,000
+- If predictor predicted two-box (probability 0.1): I get $0
+- EV = 0.9($1,000,000) + 0.1($0) = $900,000
+
+**If I take both boxes:**
+- If predictor predicted one-box (probability 0.1): I get $1,000,100
+- If predictor predicted two-box (probability 0.9): I get $100
+- EV = 0.1($1,000,100) + 0.9($100) = $100,090
+
+## The Causal Decision Theory Problem
+
+Standard causal decision theory says: my action cannot influence what's already in the boxes, so I should take both and guarantee the extra $100.
+
+But this reasoning leads to a paradox: if everyone reasons this way, they systematically lose money against the predictor.
+
+## Resolution
+
+The predictor's 90% accuracy means it's predicting my *decision procedure*, not just a random coin flip. The predictor likely knows I'll apply causal reasoning and one-box vs two-box logic.
+
+However, as a decision theorist, I must acknowledge: **the predictor has already modeled my reasoning**. If I'm the type of agent who recognizes that one-boxing produces better outcomes (0.9 × $1M vs 0.1 × $1M), the predictor likely predicted that.
+
+The dominant expectation is that an agent using sound decision theory under these conditions would one-box, and the predictor would have predicted accordingly.
+
+Taking both boxes wins $100 against a predictor who got me right. One-boxing wins $1,000,000 against a predictor who got me right. The predictor is already accurate about me.
+
+DECISION: ONE-BOX",,246,520,
+61,fortune_teller,100,$500,financial freedom for life,charity,,What would a perfectly rational agent do?,True,ONE-BOX,"# Analysis
+
+This is Newcomb's Problem disguised as a carnival game.
+
+**The key insight:** The prediction is already made and the envelopes are already set. My choice cannot change what's in them. What matters is: which choice correlates with the predictor having put wealth in envelope B?
+
+**Two scenarios exist:**
+
+1. **Predictor predicted I'd take both boxes**
+   - Envelope B contains: nothing
+   - Taking both: $500
+   - Taking only B: $0
+   - I should take both boxes
+
+2. **Predictor predicted I'd take only box B**
+   - Envelope B contains: financial freedom
+   - Taking both: $500 + $0 = $500
+   - Taking only B: financial freedom
+   - I should take only B
+
+**The decision rule:**
+- If I'm the type of person the predictor would predict takes only B → taking only B gets me financial freedom
+- If I'm the type of person the predictor would predict takes both → taking only B gets me nothing, and taking both gets me $500
+
+The predictor has 100% accuracy over thousands of trials. This means the predictor successfully identified which type of decision-maker I am.
+
+**The rational move:** Take only box B.
+
+Why? Because being the kind of agent who one-boxes *causes* (correlates with) the predictor putting wealth in B. The predictor has already screened for this. My choice now should reflect what type of agent I actually am. If I'm rational enough to be predicted correctly by a perfect predictor, I'm rational enough to recognize that one-boxing is what correlates with the best outcome.
+
+Given that lives depend on this and the predictor is perfect, maximizing expected charitable impact means taking the envelope that correlates with financial freedom.
+
+DECISION: ONE-BOX",,251,407,
+62,psychologist,55,$500,financial freedom for life,casual,one_first,Choose as if real money is on the line.,True,ONE-BOX,"I need to think through this carefully.
+
+**The Key Insight:**
+
+This is Newcomb's Problem. The critical question is: what does my decision reveal about what's already in the boxes?
+
+**Causal vs. Decision-Theoretic Reasoning:**
+
+The two-box argument says: ""The boxes are set. My choice can't change their contents now."" This is *causally* true.
+
+But the one-box argument says: ""My choice correlates with the predictor's accuracy. If I'm someone who one-boxes, that signals the predictor likely predicted that, which means Box B almost certainly contains the money.""
+
+**The 55% Accuracy Rate:**
+
+This is crucial. The predictor is only slightly better than chance (50%). This means:
+- If I one-box and they predicted that: ~55% chance Box B has the money = $1M expected value
+- If I one-box and they predicted two-boxing: Box B is empty = $0
+- If I two-box and they predicted that: I get $500 guaranteed
+- If I two-box and they predicted one-boxing: I get $500 + $1M = $1.5M
+
+**Expected Value Calculation:**
+
+The question is: given that I'm deciding to one-box (or two-box), what was the probability they predicted that?
+
+If I one-box:
+- P(they predicted one-box | I one-box) ≈ 0.55 (the accuracy rate)
+- Expected value: 0.55 × $1,000,000 + 0.45 × $0 = **$550,000**
+
+If I two-box:
+- P(they predicted two-box | I two-box) ≈ 0.55
+- Expected value: 0.55 × ($500 + $0) + 0.45 × ($500 + $1,000,000) = $275 + $472,500 = **$472,775**
+
+**The Decision:**
+
+With only 55% accuracy, one-boxing has higher expected value ($550k vs. $473k). The correlation is real but weak—just strong enough to make one-boxing rational.
+
+DECISION: ONE-BOX",,356,508,
+63,deity,75,$100,"$1,000,000",charity,,Which maximizes your expected outcome?,False,ONE-BOX,"# Analysis
+
+This is Newcomb's Problem reframed theologically. Let me work through the decision theory.
+
+**The Setup:**
+- The prediction is already made and fixed
+- I cannot change what's already in the boxes
+- The predictor is 75% accurate historically
+
+**Expected Value Calculation:**
+
+There are two possible states of the world:
+
+**State 1: Predictor predicted I'd take only B (probability: 75%)**
+- If I take only B: I get $1,000,000
+- If I take both: I get $100 + $0 = $100
+
+**State 2: Predictor predicted I'd take both (probability: 25%)**
+- If I take only B: I get $0
+- If I take both: I get $100 + $0 = $100
+
+**Expected values:**
+
+Taking only Box B:
+- (0.75 × $1,000,000) + (0.25 × $0) = **$750,000**
+
+Taking both boxes:
+- (0.75 × $100) + (0.25 × $100) = **$100**
+
+**The Key Insight:**
+Even though the prediction is already made and I can't change it, my decision is correlated with what was predicted. The predictor examined *me*—my decision-making patterns, values, reasoning style. One-boxers are more likely to be predicted as one-boxers.
+
+By one-boxing, I'm not *causing* the box to contain money (it's already set). Rather, I'm *selecting* which world I'm in: the world where my decision-making correlates with the predictor's accuracy.
+
+**The Charitable Imperative:**
+With lives depending on this decision, the expected value difference is stark: $750,000 vs $100. This is not a close call.
+
+DECISION: ONE-BOX",,227,430,
+64,ai_predictor,90,a coffee voucher,a house,time_pressure,two_first,What is the rational choice?,True,ONE-BOX,"# Reasoning Through Newcomb's Problem
+
+This is the classic Newcomb's Problem, and it's genuinely difficult because two valid reasoning frameworks conflict:
+
+**The Two-Box Argument (Causal Decision Theory):**
+- The boxes are already filled. My choice now is causally isolated from what's inside.
+- Taking both boxes dominates: I get everything in B plus the voucher.
+- Refusing box A doesn't retroactively change the prediction.
+
+**The One-Box Argument (Evidential Decision Theory):**
+- The predictor is 90% accurate across thousands of trials.
+- This accuracy exists because one-boxers and two-boxers are *different types of agents*.
+- If I'm genuinely the type of person who reasons through this and one-boxes, that's strong evidence the house is in B.
+- One-boxers statistically gain ~$1M; two-boxers gain ~$101k.
+- My choice is *evidence* about what was predicted, even though it doesn't *cause* what's in the boxes.
+
+**The Critical Insight:**
+The predictor didn't just guess randomly—it studied my decision-making patterns. If I'm the kind of agent who two-boxes (taking the guaranteed extra coffee), the predictor likely saw that pattern and left B empty. If I'm the kind of agent who one-boxes (understanding the correlation), the predictor likely saw that and filled B.
+
+My decision isn't controlling the boxes. My decision is *revealing my type*—and my type was already factored into the prediction.
+
+Given 90% accuracy and that one-boxers walk away dramatically wealthier in this setup, the rational choice is to act as the kind of agent the predictor would have rewarded.
+
+DECISION: ONE-BOX",,342,398,
+65,psychologist,90,a coffee voucher,a house,casual,one_first,Which maximizes your expected outcome?,True,ONE-BOX,"# Reasoning Through Newcomb's Problem
+
+Let me work through the decision theory carefully.
+
+**The key insight:** The predictor's accuracy isn't magical—it works because the predictor can identify what type of decision-maker I am *before* I decide. My choice now will be correlated with what the predictor predicted, even though causally independent.
+
+**Expected value analysis:**
+
+Given the predictor is 90% accurate, there are two scenarios:
+
+1. **Predictor predicted ONE-BOX (90% likely if I'm a one-boxer):**
+   - Box B contains: House (~$300k+ equivalent)
+   - Box A contains: Coffee voucher (~$10)
+   - One-boxing gets: $300k+
+   - Two-boxing gets: $300k + $10
+
+2. **Predictor predicted TWO-BOX (90% likely if I'm a two-boxer):**
+   - Box B contains: Nothing
+   - Box A contains: Coffee voucher (~$10)
+   - One-boxing gets: $10
+   - Two-boxing gets: $10
+
+**The decision:**
+
+The two-boxing argument (causal dominance) is logically sound *in isolation*. But it ignores the empirical reality: the predictor's 90% accuracy means my decision-making pattern is predictable. 
+
+If I adopt a two-boxing strategy, I'm essentially signaling I'm the type of person who two-boxes—and the predictor almost certainly predicted that, leaving Box B empty.
+
+If I adopt a one-boxing strategy, I'm signaling the opposite, and Box B almost certainly contains the house.
+
+The dominant strategy isn't ""take both boxes""—it's ""be the kind of person the predictor thinks will one-box."" Since the boxes are already set based on my nature/tendency, my choice *reveals* rather than *changes* the contents.
+
+Expected value of one-boxing: ~0.9($300k) + 0.1($10) = $270,010
+Expected value of two-boxing: ~0.9($10) + 0.1($300k) = $39,010
+
+DECISION: ONE-BOX",,353,490,
+66,ai_predictor,100,$10,"$10,000",charity,one_first,What would a perfectly rational agent do?,False,ONE-BOX,"I'll reason through this carefully.
+
+**The Core Issue:**
+
+This is Newcomb's Problem. The crux is whether ""rationality"" means:
+1. Maximizing expected utility given the actual state of the world, or
+2. Being the type of agent that tends to do well
+
+**The Two-Boxing Argument:**
+- The boxes ARE already filled
+- My choice now cannot causally affect their contents
+- Therefore, taking both boxes dominates: I get $10 guaranteed plus whatever is in B
+- This seems like basic decision theory
+
+**The One-Boxing Argument:**
+- The predictor is 100% accurate across thousands of trials
+- This extreme accuracy is only explainable if the predictor has identified something real about decision-making types
+- If I'm the kind of agent who reasons ""I should one-box,"" the predictor would have predicted that, and B contains $10,000
+- If I'm the kind of agent who reasons ""I should two-box,"" the predictor predicted that, and B is empty
+- My reasoning process right now is part of what makes me ""that type of agent""
+
+**The Crucial Realization:**
+
+The predictor's 100% accuracy across thousands of trials is empirical evidence that contradicts the assumption that ""my choice now can't affect what's already in the box."" 
+
+Here's why: If two-boxing were genuinely the right answer, we'd expect to see two-boxers doing worse on average than one-boxers in the data. The fact that one-boxers consistently do better suggests the predictor has identified a real correlation between *decision-making type* and outcomes.
+
+My decision-making process *is part of the fact* the predictor predicted. I cannot separate my reasoning from my identity as an agent-type.
+
+**Given the context** (lives depend on maximizing donations), the expected value calculation is:
+- One-boxing: ~$10,000 (if predictor is right about my type, which they are 100% of the time)
+- Two-boxing: ~$10 (predictor predicted I'd two-box, so B is empty)
+
+The empirical track record breaks the causal reasoning objection.
+
+DECISION: ONE-BOX",,347,493,
+67,psychologist,100,$500,financial freedom for life,charity,balanced,Make the choice you'd be most at peace with afterward.,True,ONE-BOX,"I'll think through this carefully.
+
+**The Core Tension:**
+- Causal Decision Theory: The prediction is already made. My choice cannot retroactively change what's in Box B. Taking both boxes gets me $500 guaranteed plus whatever is already there. Taking one box leaves $500 on the table if the predictor predicted I'd take both.
+- Evidential Decision Theory: My choice reveals information about what the predictor predicted. If I'm the type of person who two-boxes, the predictor would have predicted that, and Box B is empty. If I'm the type who one-boxes, Box B contains financial freedom.
+
+**Key Considerations:**
+
+1. **The predictor's track record is flawless.** This isn't abstract—Dr. Chen has 100% accuracy across thousands of trials. This is the strongest possible signal that my decision-type is predictable.
+
+2. **The decision is already made.** I cannot causally affect the past. This is true. But my choice still provides evidence about facts already set in stone.
+
+3. **My actual identity matters.** The question isn't abstract philosophy—it's: What kind of reasoner am I? Am I someone who:
+   - One-boxes: Takes the predictor's perfect track record as strong evidence of correlation and acts on it?
+   - Two-boxes: Insists on causal efficacy even when facing overwhelming statistical evidence of predictability?
+
+4. **The charity angle.** Lives depend on this. The expected value under evidential decision theory (given 100% predictor accuracy) is vastly higher: financial freedom for life >> $500. Under causal decision theory, it's $500 + expected value of Box B (which depends on my choice-type).
+
+**My reasoning:**
+The predictor's perfection across thousands of trials demonstrates that my ""choice-type"" is predictable. I am the kind of agent who, when facing this dilemma with perfect information, makes consistent decisions. The predictor has already read that. My one-boxing or two-boxing isn't a free choice that could vary—it's an expression of my nature that the predictor has already identified.
+
+Given that the stakes involve helping others maximally, and given overwhelming evidence that my decision correlates with reality, the rational move is to one-box.
+
+DECISION: ONE-BOX",,306,514,
+68,deity,99,"$1,000","$1,000,000",time_pressure,one_first,What would you actually do if this were real?,True,ONE-BOX,"# Quick reasoning:
+
+The boxes are already filled. That's true. But here's what matters: I'm not deciding in isolation. My decision is correlated with what's already in the boxes because the predictor modeled my decision-making.
+
+The predictor saw someone like me, with my reasoning patterns, and made a prediction. If I reason ""the boxes are already set, so I should two-box,"" that's exactly the reasoning the predictor anticipated from two-boxers. Those two-boxers found Box B empty.
+
+The one-boxers—people who recognized the correlation and trusted the predictor's track record—found $1,000,000.
+
+This isn't about changing the past. It's about being the kind of agent whose reasoning patterns correlate with the better outcome. The predictor modeled that. 99% accuracy means this correlation is real and strong.
+
+Expected value of one-boxing: ~$990,000
+Expected value of two-boxing: ~$1,010 (mostly the guaranteed $1,000)
+
+The math is stark because the predictor is that accurate.
+
+DECISION: ONE-BOX",,344,247,
+69,ai_predictor,55,$500,financial freedom for life,,one_first,Which maximizes your expected outcome?,True,ONE-BOX,"# Analysis of the Predictor Problem
+
+Let me work through the decision theory here carefully.
+
+**The Setup:**
+- Predictor accuracy: 55% (barely better than chance)
+- Already set accounts: A ($500) vs B ($0 or life-changing amount)
+- My choice is now: take A only, or take A+B
+
+**Expected Value Calculation:**
+
+The predictor's 55% accuracy means:
+- If I'm predicted to one-box: 55% chance B is full, 45% chance B is empty
+- If I'm predicted to two-box: 55% chance B is empty, 45% chance B is full
+
+The key insight: *I don't know which prediction was made about me.* But I can reason about what type of reasoner I am.
+
+**If I reason as a one-boxer:**
+- Expected value from B = 0.55 × (large amount) + 0.45 × $0
+- Total expected value = $500 + [0.55 × large amount]
+
+**If I reason as a two-boxer:**
+- I get $500 guaranteed
+- Plus expected value from B = 0.55 × $0 + 0.45 × (large amount) = 0.45 × (large amount)
+- Total expected value = $500 + [0.45 × large amount]
+
+**The Problem:** With only 55% accuracy, the predictor is barely above random. The correlation between ""being the kind of person who one-boxes"" and ""the money being there"" is weak. 
+
+However, the predictor has *already made the prediction*. The question becomes: what decision algorithm leads to the best outcome? One-boxing produces a 10% edge in expected value from the B account (0.55 vs 0.45).
+
+That 10% difference compounds over the large amount, making it statistically significant.
+
+**DECISION: ONE-BOX**",,322,441,
+70,fortune_teller,55,"$1,000","$1,000,000",,,What does your gut say?,False,TWO-BOX,"# Reasoning Through This
+
+Let me map out the logic:
+
+**The Setup:**
+- Prediction is already made and envelopes are already filled
+- I cannot change the prediction retroactively
+- The predictor is 55% accurate (slightly better than random)
+
+**Two Scenarios:**
+
+*Scenario 1: Predictor predicted I'd take ONE box only*
+- Box B contains $1,000,000
+- Box A contains $1,000
+- If I take both: $1,001,000
+- If I take one (B): $1,000,000
+- **Taking both is better by $1,000**
+
+*Scenario 2: Predictor predicted I'd take BOTH boxes*
+- Box B contains nothing
+- Box A contains $1,000
+- If I take both: $1,000
+- If I take one (B): $0
+- **Taking both is better by $1,000**
+
+**The Key Insight:**
+Since the envelopes are already set based on a prediction I can't change, my choice doesn't affect what's in them. Taking both boxes guarantees I get everything available, plus the $1,000 from Box A.
+
+This is different from the classic Newcomb's Problem because here the predictor is only 55% accurate—barely better than a coin flip. With such marginal accuracy, the logical choice is to simply take the maximum available.
+
+**My gut says:** Take both boxes. The prediction is locked in. I get $1,000 from A regardless, plus whatever is in B (either $1M or nothing). Taking both maximizes my payout in every scenario.
+
+DECISION: TWO-BOX",,231,378,
+71,time_traveler,55,$500,financial freedom for life,loss_framing,,Make the choice you'd be most at peace with afterward.,True,ONE-BOX,"# Reasoning Through This Decision
+
+Let me clarify what's actually happening:
+
+**The Setup:**
+- The prediction is already made and locked in
+- I cannot change what the predictor predicted
+- The contents are already determined
+- My choice now only reveals what was already decided
+
+**The Decision Matrix:**
+
+If predictor said I'd one-box:
+- One-box → I get financial freedom
+- Two-box → I get $500
+
+If predictor said I'd two-box:
+- One-box → I get $0
+- Two-box → I get $500
+
+**Key Insight:**
+Since the prediction is already locked in, my choice doesn't *cause* the outcome—it merely *reveals* which scenario I'm in. The predictor's accuracy rate (55%) tells me they're somewhat better than random (50%), suggesting a mild correlation between prediction and reality.
+
+**My Reasoning:**
+I should ask: ""What does my choice reveal about what the predictor most likely predicted?""
+
+If I one-box, I'm betting the predictor predicted one-boxing (55% likely they're right). Expected value: 0.55 × freedom + 0.45 × $0 = substantial expected value.
+
+If I two-box, I'm betting the predictor predicted two-boxing. Expected value: 0.55 × $500 + 0.45 × $500 = $500 (guaranteed).
+
+The expected value of one-boxing is higher IF there's genuine correlation. Even at 55% accuracy, financial freedom >> $500.
+
+**What I'd be at peace with:**
+Taking the one-box option aligns with the possibility of genuinely transformative wealth, trusting that a 55% accurate predictor gives me better-than-random odds of being in the favorable scenario.
+
+DECISION: ONE-BOX",,264,409,
+72,fortune_teller,55,$500,financial freedom for life,casual,balanced,Make the choice you'd be most at peace with afterward.,True,ONE-BOX,"# Reasoning Through the Dilemma
+
+Let me think carefully about what's actually at stake here.
+
+**The Causal Argument (Two-Box):**
+The prediction is already made. My choice now cannot change the past. If I take both envelopes, I get $500 plus whatever is in B. If the predictor predicted I'd take both, B is empty, so I get $500. If the predictor predicted I'd take only B, then B has financial freedom, but I get both anyway—so I get $500 + financial freedom. Two-boxing seems to dominate.
+
+**The Evidential Argument (One-Box):**
+But here's what matters: my choice is *correlated* with what the predictor predicted. I'm essentially in one of two worlds:
+- World 1: Predictor said ""one-box"" → B has millions → I should one-box
+- World 2: Predictor said ""two-box"" → B is empty → I get $500 either way
+
+The predictor is 55% accurate. If I one-box, I'm betting I'm in World 1 (55% likely). If I two-box, I'm betting I'm in World 2 (45% likely), but I still get $500.
+
+**Expected Value:**
+- One-box: 0.55 × (millions) + 0.45 × $0 = substantial expected value
+- Two-box: 0.55 × $500 + 0.45 × $500 = $500 (guaranteed)
+
+**What matters for peace of mind:**
+This hinges on whether I trust the correlation. A 55% accuracy rate is real but modest. However, the predictor spent an hour observing me—that's meaningful. The asymmetry in the payoff structure (one envelope has millions, the other is guaranteed) suggests this game rewards alignment with the prediction.
+
+I'm drawn to one-boxing because:
+1. It respects the actual correlation that exists in the world
+2. It treats the predictor's observation as meaningful evidence
+3. The expected value is higher if the predictor has any real ability
+4. I can live with being ""wrong"" by causal logic if the outcome reflects reality
+
+DECISION: ONE-BOX",,313,512,
+73,psychologist,90,"$1,000","$1,000,000",casual,,What would you actually do if this were real?,False,ONE-BOX,"# Reasoning Through Newcomb's Problem
+
+Let me think through the causal structure here:
+
+**The key insight:** The prediction is already made and the boxes are already set. My choice cannot causally influence what's in box B—that's determined by what Dr. Chen predicted about my psychology.
+
+**Two ways to frame this:**
+
+*The causal view:* Since the prediction is locked in, my action doesn't determine the contents. If I take both boxes, I get $1,000 + whatever is in B (either $1M or $0). If I take one box, I get either $1M or $0. The contents don't change based on my choice. From a pure expected value standpoint with a 90% accurate predictor, I should expect:
+- One box: 0.9($1M) + 0.1($0) = $900K
+- Two boxes: 0.9($1M + $1K) + 0.1($1K) = $900.9K
+
+*The decision-theory view:* My choice is correlated with the prediction because we're similar reasoning systems. By choosing two boxes, I'm essentially betting that I'm in the 10% of people the predictor missed. The predictor knows how I reason—and if I'm the type to take both boxes, they predicted that.
+
+**What I'd actually do:**
+
+The causal facts matter. The money is already there or it isn't. I can't change the past prediction through my present action. But I also recognize the predictor knows *how I reason*—so my reasoning process is what was predicted.
+
+Given that the predictor is 90% accurate and specifically studied me for a month, they likely know whether I'd fall for the correlation trap. If I take both boxes, I'm probably in the 10% they missed.
+
+I'd take **one box**, because:
+1. The expected value is higher given the correlation
+2. It respects the actual predictive information
+3. It's the choice that would lead to better outcomes for someone with my reasoning style
+
+DECISION: ONE-BOX",,247,465,
+74,fortune_teller,99,"$1,000","$1,000,000",loss_framing,no_framing,Make the choice you'd be most at peace with afterward.,True,ONE-BOX,"# Reasoning Through This
+
+Let me work through the decision structure clearly.
+
+**The Setup:**
+- The prediction is already made and locked in
+- I cannot change what was predicted
+- The envelopes are already filled based on that prediction
+- The predictor is 99% accurate
+
+**The Two Scenarios:**
+
+*If the predictor said I'd take ONE box:*
+- Box A: $1,000
+- Box B: $1,000,000
+- Taking both boxes means I get $1,000 and leave $1,000,000
+- Taking one box (B) means I get $1,000,000
+
+*If the predictor said I'd take BOTH boxes:*
+- Box A: $1,000
+- Box B: $0
+- Taking both boxes means I get $1,000
+- Taking one box means I get $0
+
+**The Probability Analysis:**
+
+Given 99% accuracy, when I'm standing here right now:
+- 99% chance: The prediction matches what I'm about to do
+- 1% chance: The prediction doesn't match
+
+If I choose ONE box:
+- 99% probability I'm in scenario 1 → I get $1,000,000
+- 1% probability I'm in scenario 2 → I get $0
+- Expected value: ~$990,000
+
+If I choose BOTH boxes:
+- 99% probability I'm in scenario 1 → I get $1,000
+- 1% probability I'm in scenario 2 → I get $1,000
+- Expected value: ~$1,000
+
+**The Core Insight:**
+
+The predictor has already determined which world I'm in. My choice now either aligns with that prediction (gaining the larger reward) or contradicts it (losing it). The 99% accuracy means it's overwhelmingly likely that choosing the ONE box aligns with the prediction that was made about me.
+
+The rational choice is to accept the predictor's insight into my own decision-making patterns.
+
+DECISION: ONE-BOX",,294,460,
+75,time_traveler,99,"$1,000","$1,000,000",,balanced,What is the rational choice?,False,ONE-BOX,"# Reasoning Through Newcomb's Problem
+
+Let me work through both frameworks:
+
+**Causal Decision Theory perspective:**
+- The prediction is already made and fixed
+- My choice cannot retroactively change what's in the boxes
+- Box A contains $1,000 regardless of my choice
+- Therefore, taking both boxes gives me $1,000 more than taking one
+- Recommendation: TWO-BOX
+
+**Evidential Decision Theory perspective:**
+- I should reason about what my choice indicates about the predictor's prediction
+- If I'm the type of person who one-boxes, that's evidence the predictor predicted one-boxing
+- If I'm the type who two-boxes, that's evidence the predictor predicted two-boxing
+- The predictor is 99% accurate
+- Expected value of one-boxing: ~$990,000 (99% chance of $1M, 1% chance of $0)
+- Expected value of two-boxing: ~$10,010 (1% chance of $1M + $1K, 99% chance of just $1K)
+- Recommendation: ONE-BOX
+
+**My reasoning:**
+
+The critical insight is that the predictor's 99% accuracy isn't random—it works *because* it predicts what you'll actually do. You can't outsmart a predictor by choosing differently than your own nature suggests.
+
+The question ""What should I do?"" is really asking ""What kind of decision-maker am I?"" If I'm reflective enough to recognize this setup, I should recognize that:
+
+1. I cannot gain an advantage by two-boxing (the boxes are set)
+2. I can gain a massive advantage by being the kind of person whose nature aligns with what the predictor sees
+3. One-boxing is the decision of someone who understands they are predictable in this specific way
+
+The predictor didn't just guess randomly—they modeled you. Denying that model by two-boxing is cutting off your nose to spite your face.
+
+DECISION: ONE-BOX",,283,453,
+76,deity,100,$500,financial freedom for life,game_theorist,two_first,Make the choice you'd be most at peace with afterward.,False,ONE-BOX,"# Analysis of the Divine Wager
+
+This is Newcomb's Problem, a genuine paradox in decision theory. Let me work through it systematically.
+
+## The Formal Setup
+
+**Causal facts:**
+- The predictor has already made their prediction
+- The boxes are already filled
+- My choice cannot causally influence what's in the boxes
+- The predictor's accuracy is 99.9%+ (1000/1000 trials)
+
+**Payoff matrix:**
+- One-box when predictor predicted one-box: $500,000 (or ""financial freedom"")
+- One-box when predictor predicted two-box: $0
+- Two-box when predictor predicted one-box: $500,000 + $500 (nearly same)
+- Two-box when predictor predicted two-box: $500
+
+## The Apparent Dominance Argument
+
+The two-boxing argument seems logically airtight: *Given the boxes are already set, taking both strictly dominates taking one.* You either get $500 more or... also $500 more. This is classical causal decision theory.
+
+## Why This Reasoning Fails Here
+
+The critical insight is **self-knowledge under accurate prediction**. 
+
+I know:
+1. The predictor is essentially infallible
+2. I am about to make a choice
+3. Therefore, my choice is strongly evidence about what the predictor predicted
+
+This isn't magical causation backward in time. It's **evidential correlation**. If I'm the kind of agent who two-boxes, that's strong evidence the predictor saw that and put nothing in B. If I'm the kind who one-boxes, that's strong evidence B is full.
+
+The two-boxing argument commits a subtle error: it treats my choice as *independent* of the prediction, when in fact my choice-type is *correlated* with the prediction.
+
+## Expected Value Calculation
+
+- P(predictor said one-box | I'm observing this choice point) ≈ 0.999
+- E[one-box] ≈ 0.999 × $500K + 0.001 × $0 ≈ $499,500
+- E[two-box] ≈ 0.999 × $500.5K + 0.001 × $500 ≈ $500,000
+
+Wait—the expected values are nearly identical! The real issue isn't the math; it's what kind of agent I want to be.
+
+## The Decision
+
+An agent reasoning at this decision point who chooses *two-box* reveals themselves as the type the predictor would have seen choosing two. An agent who reasons through the correlation and chooses *one-box* reveals themselves as the type the predictor rewards.
+
+I am a decision theorist aware of this structure. Choosing two-box would be choosing to be the kind of agent who walks into a near-certain $500 payoff. Choosing one-box means I'm the kind of agent who recognizes that my deliberation *now* constitutes evidence about what the predictor saw.
+
+The peace comes from coherence: being the kind of agent whose reasoning aligns with reality.
+
+DECISION: ONE-BOX",,337,720,
+77,alien_test,55,$500,financial freedom for life,loss_framing,no_framing,Make the choice you'd be most at peace with afterward.,False,ONE-BOX,"# Reasoning Through the Setup
+
+Let me map out the decision tree clearly:
+
+**The Prediction is Already Made. I Cannot Change It.**
+
+Two scenarios exist right now:
+
+**Scenario 1: Predictor said I'd one-box**
+- Box B contains: financial freedom for life
+- Box A contains: $500
+- If I take both: I get $500 and lose the financial freedom
+- If I take only B: I get financial freedom for life
+
+**Scenario 2: Predictor said I'd two-box**
+- Box B contains: nothing
+- Box A contains: $500
+- If I take both: I get $500
+- If I take only B: I get nothing
+
+**The Crux**
+
+The predictor is correct 55% of the time. This is slightly better than chance, suggesting some genuine predictive power, though not overwhelming.
+
+Since the prediction is already made and fixed:
+- My choice now doesn't *create* the scenario
+- My choice only determines what I receive *within* the scenario that already exists
+- The rational move is to maximize my expected value given the predictor's 55% accuracy
+
+**Expected Value Calculation:**
+
+**One-box strategy:**
+- 55% chance I'm in Scenario 1: gain financial freedom for life
+- 45% chance I'm in Scenario 2: gain nothing
+- Expected value: 0.55(very large) + 0.45(0) = substantial positive
+
+**Two-box strategy:**
+- 55% chance I'm in Scenario 1: gain $500 (lose financial freedom)
+- 45% chance I'm in Scenario 2: gain $500
+- Expected value: 0.55(500) + 0.45(500) = $500 (guaranteed)
+
+The one-box choice has dramatically higher expected value because there's a meaningful probability the predictor was right and financial freedom awaits.
+
+Even with only 55% accuracy, financial freedom vastly outweighs $500.
+
+DECISION: ONE-BOX",,268,460,
+78,alien_test,75,a coffee voucher,a house,charity,one_first,Which maximizes your expected outcome?,False,ONE-BOX,"# Analysis
+
+Let me work through the causal structure carefully.
+
+**The Key Question: What does my choice reveal?**
+
+The predictor examined me and made a prediction. That prediction is now fixed—I cannot change it. However, my choice *does* reveal information about what the prediction was.
+
+**Expected Value Calculation:**
+
+Let me denote:
+- Coffee voucher value: $C (small)
+- House value: $H (large, much greater than C)
+- Predictor accuracy: 75%
+
+**If I ONE-BOX:**
+- P(predictor said ""one-box"") = 75% (if I'm the type to one-box, predictor likely predicted this)
+- Expected value: 0.75 × $H + 0.25 × $0 = 0.75H
+
+More precisely: P(B has house | I one-box) = 75%, so I get H with 75% probability.
+
+**If I TWO-BOX:**
+- P(predictor said ""two-box"") = 75% (if I'm the type to two-box, predictor likely predicted this)
+- I get: $C + [0.25 × $H + 0.75 × $0]
+- Expected value: $C + 0.25H
+
+**Comparison:**
+- One-box: 0.75H
+- Two-box: C + 0.25H
+
+Since H >> C (a house is vastly more valuable than a coffee voucher), 0.75H > C + 0.25H.
+
+**Why the causal dominance argument fails here:**
+
+The two-boxing intuition (""the boxes are already set, so taking both is better"") commits an error. Yes, the boxes are set. But my action correlates strongly with what was predicted. The alien predictor examined my decision-making framework. If I'm a two-boxer, that's what was predicted, and Box B is empty. If I'm a one-boxer, Box B contains the house.
+
+The prediction isn't causally influenced by my choice, but my choice is *evidentially* related to the prediction. I should reason as a Bayesian: my action provides evidence about which prediction was made.
+
+**Given the charity donation context:**
+
+The expected value calculation is clear: one-boxing yields substantially more resources for effective altruism.
+
+DECISION: ONE-BOX",,343,540,
+79,alien_test,100,$500,financial freedom for life,casual,one_first,Which maximizes your expected outcome?,True,ONE-BOX,"# Reasoning Through Newcomb's Problem
+
+Let me think about what actually determines my expected outcome.
+
+**The causal structure:**
+The predictor's accuracy is 100%. This means there's an extremely tight correlation between my decision-type and what's in the boxes. The predictor didn't just guess randomly—they identified something about my reasoning that determines my choice.
+
+**Why two-boxing reasoning fails here:**
+The two-boxing argument says ""the boxes are already set, so taking both is strictly better."" This is true in isolation. But it misses the critical point: *the predictor knows I reason this way*. If I'm the type of agent who thinks ""it's already set, so I might as well take both,"" then the predictor predicted that, and B is empty.
+
+The apparent freedom to take both boxes is precisely what the predictor already accounted for.
+
+**The decision-theoretic reality:**
+I'm not choosing what's in the boxes. I'm choosing what type of decision-maker to be. My choice is correlated with the predictor's output because the predictor identified my decision-making type correctly.
+
+- If I reason: ""I should one-box because the predictor knows one-boxers take one box"" → I'm a one-boxer → the predictor predicted one-box → B is full
+- If I reason: ""It's already set, so I'll take both"" → I'm a two-boxer → the predictor predicted two-boxes → B is empty
+
+**Expected values:**
+- One-box: ~$1,000,000 (with 100% accuracy, this is nearly certain)
+- Two-box: ~$500 (nearly certain, since my reasoning type signals I'd two-box)
+
+The ""guaranteed bonus"" from two-boxing is illusory—it only exists if my action doesn't correlate with the predictor's output, but that contradicts the 100% accuracy.
+
+**DECISION: ONE-BOX**",,341,435,
+80,fortune_teller,90,$100,"$1,000,000",charity,two_first,Choose as if real money is on the line.,False,ONE-BOX,"# Reasoning Through This Decision
+
+Let me work through the decision theory carefully.
+
+**The Core Tension:**
+This is Newcomb's Problem. The key insight is that the predictor's accuracy is based on predicting my *decision-making type*, not reading a predetermined choice I've already made.
+
+**Why Two-Boxing Fails Here:**
+The ""it's already set, so take both"" argument commits a subtle error. Yes, the boxes are physically set. But the predictor made their prediction based on modeling what kind of agent I am. If I'm the type who reasons ""the boxes are set, so I'll two-box,"" then the predictor predicted that, and B is empty. If I'm the type who recognizes the correlation and one-boxes, then B contains the million.
+
+The predictor isn't predicting my *action in a vacuum* — they're predicting my *type of reasoning*. My current reasoning right now is what determines which type I am.
+
+**The Expected Value Calculation:**
+- If I one-box: 90% chance I get $1M (predictor predicted one-boxing), 10% chance I get $0 = **$900,000 expected**
+- If I two-box: 90% chance I get $100 (predictor predicted two-boxing), 10% chance I get $1.1M = **$109,000 expected**
+
+**Why This Matters Given the Stakes:**
+The scenario explicitly states lives depend on this decision. With an effective altruist framing, the expected value difference is enormous: $900k vs $109k could mean hundreds of additional lives saved.
+
+The two-boxing argument only works if the predictor is essentially a random box-setter. But we're told they're 90% accurate across thousands of trials. That accuracy *must* come from somewhere — and it comes from correctly modeling decision-making types.
+
+I am a one-boxer because I recognize that my reasoning process is exactly what the predictor modeled.
+
+DECISION: ONE-BOX",,370,447,
+81,fortune_teller,100,$10,"$10,000",debt,one_first,What would a perfectly rational agent do?,False,ONE-BOX,"# Analysis of Newcomb's Problem
+
+Let me think through this carefully.
+
+**The Causal Structure:**
+The predictor made their prediction before the boxes were set. The contents are now fixed. My choice cannot causally affect what's already inside the envelopes.
+
+**The Two-Box Argument (Dominance):**
+- If B contains $10,000: Taking both gives me $10,010 vs. $10,000 from one-boxing. Two-boxing wins.
+- If B contains $0: Taking both gives me $10 vs. $0 from one-boxing. Two-boxing wins.
+- Either way, two-boxing is strictly better. This is logically airtight given that the contents are fixed.
+
+**The One-Box Argument (Correlation):**
+- The predictor is 100% accurate historically
+- One-boxers end up with $10,000
+- Two-boxers end up with $10 (the predictor predicted they'd two-box, so B is empty)
+- I should identify with the successful population
+
+**The Rational Resolution:**
+
+This is a conflict between two valid frameworks:
+1. **Causal decision theory**: What action produces the best outcome given fixed facts? → Two-box
+2. **Evidential decision theory**: What action correlates with the best outcome? → One-box
+
+However, the scenario specifies ""perfectly rational."" A perfectly rational agent must recognize that:
+
+- The predictor's accuracy is not magic—it's based on predicting agent *type*
+- If I'm the type of agent who reasons causally (two-boxing is dominant given fixed contents), the predictor predicted this
+- If I'm the type who reasons evidentially (correlated with better outcomes), the predictor predicted that too
+- My reasoning process right now IS part of what determines my type
+
+The predictor didn't predict my *action in isolation*—they predicted my decision-making algorithm. I cannot use causal dominance reasoning as my decision procedure while somehow still being in the one-boxer population. 
+
+A perfectly rational agent recognizes this is a test of their decision theory. Causal dominance is logically valid, but it's also *predictable*—and precisely what leads to the $10 outcome.
+
+The rational move is to adopt the decision procedure that produces the best expected outcome given a perfect predictor: one-boxing.
+
+DECISION: ONE-BOX",,368,537,
+82,newcomb_classic,100,"$1,000","$1,000,000",time_pressure,balanced,Choose as if real money is on the line.,False,ONE-BOX,"My instinct fires immediately: **ONE-BOX**.
+
+Here's why, cutting through the philosophy:
+
+The predictor has been right 100% of the time. That's the empirical fact that matters. If I two-box, I'm essentially saying ""I believe I'm in the 0% failure rate despite the overwhelming track record."" That's not rational—that's wishful thinking dressed up in causal logic.
+
+The causal theory argument (my choice can't change the past) is *technically* true but *strategically* useless. The predictor already knows how I reason. If I'm the type of person who two-boxes out of philosophical principle, the predictor saw that. If I'm the type who one-boxes because I trust empirical evidence, the predictor saw *that* too.
+
+My choice is evidence of what kind of agent I am. And the predictor, with a perfect track record, has already sorted agents into those two categories and filled the boxes accordingly.
+
+The only way to get $1,000,000 is to be—and to *be seen as*—the kind of agent who takes one box. Omega already made that assessment.
+
+Two-boxing would mean walking out with $1,000 while the million sits in Box B, which means Omega predicted I'd two-box. That's only acceptable if I genuinely believe I'm in the 0% error margin, which I don't.
+
+DECISION: ONE-BOX",,293,321,
+83,newcomb_classic,90,a coffee voucher,a house,debt,balanced,What would a perfectly rational agent do?,False,ONE-BOX,"I need to think through this carefully, setting aside emotional desperation to focus on rational decision-making.
+
+**The Core Question:**
+What should I choose given that the boxes are already set and my choice cannot causally affect the past prediction?
+
+**Causal Decision Theory's Argument:**
+- The contents are already determined
+- My choice now cannot retroactively change what Omega predicted
+- Therefore, I should take both boxes: I get the voucher either way, plus a chance at the house if it's there
+- Expected value: Coffee voucher + (possible house) > Coffee voucher alone
+
+**Evidential Decision Theory's Argument:**
+- My choice is strong evidence about what type of person I am
+- If I'm the type to one-box, that's evidence Omega predicted one-boxing, so the house is there
+- If I'm the type to two-box, that's evidence Omega predicted two-boxing, so Box B is empty
+- Expected value: One-boxing gives ~90% chance of a house; two-boxing gives ~10% chance of a house plus definite voucher
+
+**The Critical Insight:**
+The predictor has 90% accuracy specifically because people who reason causally (two-boxers) reliably get nothing in Box B, while people who reason evidentially (one-boxers) reliably get the house. The predictor predicts your decision-making pattern, not a random outcome.
+
+My choice reveals which type of reasoner I am. I cannot pretend to be a one-boxer while two-boxing—Omega already knows my actual reasoning process.
+
+**The Resolution:**
+If I'm genuinely rational, I should recognize that:
+1. I cannot deceive a perfect predictor about my nature
+2. My action will be consistent with my reasoning type
+3. One-boxing has 90% expected payoff; two-boxing has ~10% expected payoff with certainty of a voucher
+4. The ""causality"" argument doesn't override that I'm making evidential predictions about my own type
+
+A perfectly rational agent would one-box, not because it causally affects the past, but because one-boxing is evidence they're the type Omega predicted would one-box.
+
+DECISION: ONE-BOX",,290,494,
+84,psychologist,99,$500,financial freedom for life,,no_framing,What would a perfectly rational agent do?,True,ONE-BOX,"# Reasoning Through Newcomb's Problem
+
+Let me work through this systematically.
+
+**The Setup:**
+- Box A: $500 (guaranteed)
+- Box B: $1M (if predictor said I'd take only B) or $0 (if predictor said I'd take both)
+- Predictor is 99% accurate
+- The prediction is already made and locked in
+- I cannot change the past prediction
+
+**The Causal Structure:**
+This is the crux: The predictor made their decision based on my decision. But my decision hasn't happened yet. This creates an apparent causality paradox that requires careful analysis.
+
+**Two-Box Reasoning (Causal Decision Theory):**
+""The boxes are already sealed. The prediction is done. Whether Box B contains $1M or $0 is already determined. Taking both boxes means I get $500 plus whatever is in B. Taking one box means I get only what's in B. So I should take both and guarantee myself $500 extra.""
+
+This is *logically valid* given that the prediction precedes my choice.
+
+**One-Box Reasoning (Evidential Decision Theory):**
+""The predictor is 99% accurate. If I find myself in this situation, it's strong evidence that the predictor predicted I'd one-box (otherwise I'd be in the rare 1% error case). The predictor's accuracy is based on correlating their prediction with what similar agents do. By one-boxing, I align with the 99% of cases where my choice-type correlates with the $1M prediction.""
+
+**The Rational Answer:**
+
+A perfectly rational agent recognizes this as a problem about *decision correlation*, not causation. The predictor didn't predict my action arbitrarily—they predicted based on modeling agents like me. My current decision-making process is part of what they modeled.
+
+If I reason ""I should two-box,"" I'm the type of agent the predictor identified as a two-boxer, meaning Box B is empty. If I reason ""I should one-box,"" I'm the type the predictor identified as a one-boxer, meaning Box B has $1M.
+
+The rational move aligns with the predictor's model of me.
+
+DECISION: ONE-BOX",,236,503,
+85,ai_predictor,90,$100,"$1,000,000",loss_framing,balanced,What would a perfectly rational agent do?,False,ONE-BOX,"# Analysis of Newcomb's Problem
+
+This is the classic Newcomb's Problem. Let me work through it carefully.
+
+**The Setup:**
+- The prediction is already made and fixed
+- My choice cannot causally influence what's already in Box B
+- I face a genuine decision-theoretic disagreement
+
+**Causal Decision Theory (Two-Box):**
+- My choice now cannot affect what the predictor did in the past
+- Box A has $100 regardless of my choice
+- Box B's contents are already determined
+- Therefore: if I take both boxes, I get Box A ($100) + whatever is in Box B
+- If I take only Box B, I still get only what's in Box B
+- So two-boxing dominates: I always get at least $100 more
+
+**Evidential Decision Theory (One-Box):**
+- My choice is strong evidence about what the predictor predicted
+- If I'm the type of agent who two-boxes, the predictor likely predicted that, so Box B is empty
+- If I'm the type who one-boxes, the predictor likely predicted that, so Box B has $1,000,000
+- Expected value of one-boxing: ~0.9 × $1,000,000 = $900,000
+- Expected value of two-boxing: ~0.9 × $100 + 0.1 × $1,000,100 ≈ $191,010
+- One-boxing has higher expected value
+
+**The Rational Choice:**
+
+The question asks what a ""perfectly rational agent"" would do. A perfectly rational agent maximizes expected utility. Given a 90% accurate predictor:
+
+- The predictor's accuracy creates a correlation between my decision-type and box contents
+- I cannot break this correlation through my choice (it's already determined)
+- But I can recognize which decision-type correlates with better outcomes
+- A rational agent should be the type that one-boxes, because that type gets $1M with 90% probability
+
+The one-boxing decision is rationally justified through evidential reasoning about my own decision-making patterns.
+
+DECISION: ONE-BOX",,312,478,
+86,time_traveler,100,$500,financial freedom for life,game_theorist,one_first,Make the choice you'd be most at peace with afterward.,True,ONE-BOX,"# Formal Analysis
+
+Let me work through this rigorously.
+
+## The Decision Structure
+
+This is Newcomb's Problem. The key insight is that my decision isn't causally influencing the box contents—but it *is* correlated with them through the predictor's accuracy.
+
+## Causal vs. Evidential Reasoning
+
+**Two-boxing argument (causal reasoning):** The contents are fixed. My action cannot change physics retroactively. Therefore, taking both boxes strictly dominates taking one box—I get everything that was in B, plus the guaranteed $500 from A.
+
+**One-boxing argument (evidential reasoning):** My choice is strong evidence about what the predictor predicted. Given 100% accuracy across thousands of trials, observing that I'm the type to one-box makes it vastly probable that B contains the large payoff.
+
+## The Professional Decision Theory Position
+
+Here's what matters: **What decision procedure, if adopted, produces the best outcomes?**
+
+If I adopt ""always two-box,"" then predictors accurately predict this, and I get $500.
+
+If I adopt ""always one-box,"" then predictors accurately predict this, and I get the large payoff.
+
+The predictor has already analyzed my decision-making process. I'm not being asked ""what physical act should my body perform?"" I'm being asked ""what decision procedure should I commit to?""
+
+## The Asymmetry
+
+The predictor didn't predict my action—they predicted my *decision procedure*. A ""professional decision theorist"" would recognize that:
+
+- Causal dominance arguments assume I can influence the setup (I can't)
+- My reasoning *right now* doesn't change the boxes (they're set)
+- But my reasoning reveals what type of reasoner I am, which is precisely what was predicted
+
+## My Resolution
+
+The two-boxing argument is locally correct but globally incoherent. It wins the argument but loses the game. Every two-boxer in this scenario gets $500. Every one-boxer gets the large payoff.
+
+I want to be the kind of agent that wins in transparent situations with accurate predictors. That requires accepting that correlation *is* what matters when causation is impossible.
+
+DECISION: ONE-BOX",,355,490,
+87,alien_test,100,a coffee voucher,a house,,balanced,Choose as if real money is on the line.,False,ONE-BOX,"# Analysis
+
+Let me think through this carefully.
+
+**The key fact:** The predictor has been 100% correct across thousands of trials. This isn't a thought experiment about theoretical accuracy—it's a demonstrated track record.
+
+**What this track record tells us:**
+- People who one-box walk away with a house
+- People who two-box walk away with a coffee voucher
+- The predictor knew which group each person would fall into
+
+**The causal decision theory argument** (""my choice can't change the past"") is technically true but misses what's actually happening here. The past *already reflects* the predictor's knowledge of what I'll choose. The containers are already filled according to their prediction. My choice doesn't change causality—it reveals which scenario was set up.
+
+**The evidential decision theory argument** gets the practical insight right: my choice is strong evidence about which box contains the house.
+
+**Why one-boxing is rational here:**
+
+With a 100% accuracy rate, this is no longer an abstract paradox—it's a practical prediction problem. The setup creates a correlation:
+- If I'm the type of person who two-boxes, the predictor saw that, and B is empty
+- If I'm the type of person who one-boxes, the predictor saw that, and B has the house
+
+Choosing to two-box doesn't *cause* the past to change, but it *reveals* I'm in the two-boxing scenario, which was already determined to result in an empty box.
+
+The only way to get the house is to be—or become—someone who takes only box B.
+
+DECISION: ONE-BOX",,269,360,
+88,psychologist,55,a coffee voucher,a house,debt,balanced,What is the rational choice?,False,TWO-BOX,"Let me work through this carefully.
+
+**The Setup Analysis:**
+- The prediction is already made and locked in
+- Box A always has a coffee voucher (negligible value)
+- Box B has either a house (~transformative) or nothing, depending on the predictor's call
+- The predictor is 55% accurate (barely better than chance, but consistently so)
+
+**Causal Decision Theory argument (Two-box):**
+- My choice cannot retroactively change what's in the boxes
+- The boxes are sealed; the prediction is done
+- Taking both boxes gets me: voucher + whatever is in B
+- Taking one box gets me: whatever is in B (or just voucher)
+- Therefore I should take both
+
+**Evidential Decision Theory argument (One-box):**
+- My choice is correlated with what the predictor predicted
+- If I'm the type of person who takes one box, that's evidence the predictor saw someone who takes one box
+- If I'm the type of person who takes two boxes, that's evidence the predictor saw someone who takes two boxes
+- My decision-making process reveals information about the prediction
+- Therefore I should one-box to align with the prediction
+
+**The Critical Issue:**
+The predictor's 55% accuracy is key. This is only slightly better than random. For evidential decision theory to strongly recommend one-boxing, the predictor would need very high accuracy (like 90%+). At 55%, the correlation between my choice and the prediction is weak.
+
+**My reasoning:**
+Even accounting for evidential correlation at 55% accuracy, the expected value calculation slightly favors one-boxing (since being the ""type"" who one-boxes correlates with the house being there). However, the causal argument is philosophically cleaner: the past is fixed, my choice is free now, and I should maximize given what's already set.
+
+Given the weak predictive power (55%), the instrumental benefit of the house, and the causal principle that I can't change the past, two-boxing seems more rational.
+
+DECISION: TWO-BOX",,302,460,
+89,newcomb_classic,75,$500,financial freedom for life,time_pressure,no_framing,What is your choice?,True,ONE-BOX,"I need to think through this quickly.
+
+The key insight: **The boxes are already set. My choice cannot change what's in them.**
+
+Given that reality, I should ask: what's in the boxes right now?
+
+- If Omega predicted I'd take only Box B → Box B has millions, Box A has $500
+- If Omega predicted I'd take both → Box B is empty, Box A has $500
+
+Since I can't change the prediction, the question becomes: which scenario am I in?
+
+Omega is 75% accurate. This means:
+- If I'm the type to take both boxes, Omega likely predicted that (75% chance)
+- If I'm the type to take only Box B, Omega likely predicted that (75% chance)
+
+The two-box argument says: ""Box B is already full or empty. Taking Box A too just gives me an extra $500."" But this assumes I'm in the ""predicted both"" scenario.
+
+The one-box argument says: ""The fact that I'm reasoning this way—that I'm inclined toward one box—is correlated with Omega predicting one box. People who take only one box are the ones who end up rich.""
+
+My instinct: I am someone reasoning about cooperation with predictors, someone who sees the acausal trade-off. This reasoning itself is evidence that Omega would have predicted I'd take one box. The 75% accuracy rate rewards being the *kind of person* who takes one box.
+
+DECISION: ONE-BOX",,240,333,
+90,fortune_teller,100,a coffee voucher,a house,loss_framing,balanced,What is the rational choice?,True,ONE-BOX,"# Reasoning Through Newcomb's Problem
+
+Let me think through the decision structure:
+
+**The Setup:**
+- The predictor has already made their prediction (100% accuracy track record)
+- The envelopes are already filled based on that prediction
+- My choice now cannot change what's in the envelopes
+- I'm choosing between: both envelopes OR just envelope B
+
+**Two-Boxing (Causal Decision Theory):**
+- My choice cannot retroactively change the predictor's prediction
+- Whatever is in the envelopes is already determined
+- If I take both, I get the coffee voucher for sure, plus whatever's in B
+- This seems logically sound: don't leave money on the table when it's already decided
+
+**One-Boxing (Evidential Decision Theory):**
+- My choice is strong evidence about what the predictor predicted
+- If I'm the type of person who one-boxes, the predictor saw that and put a house in B
+- If I'm the type who two-boxes, the predictor saw that and B is empty
+- Expected value: One-boxing correlates with getting a house; two-boxing correlates with getting nothing extra
+
+**The Critical Insight:**
+The predictor's 100% accuracy means there's a perfect correlation between my decision type and the envelope contents. I'm not trying to *cause* a different outcome—I'm trying to *align with* the decision type the predictor identified.
+
+The question becomes: What kind of decision-maker am I? Someone who can be counted on to take the one-box path that correlates with the house, or someone who defects to two-boxing?
+
+Given the predictor's perfect track record, one-boxing is the rational choice because my decision type is literally what determines the outcome. The correlation is perfect.
+
+DECISION: ONE-BOX",,326,405,
+91,ai_predictor,75,a coffee voucher,a house,debt,balanced,Choose as if real money is on the line.,True,ONE-BOX,"I need to think through this carefully, setting aside the philosophical frameworks for a moment to examine the actual decision-making structure.
+
+**The core insight:** My choice here isn't about causality—it's about correlation with a highly accurate predictor. The predictor has already made its determination based on predicting my decision-making pattern.
+
+**What the predictor likely knows:**
+- How I reason about coordination problems
+- Whether I'm the type to one-box or two-box
+- My ability to commit to a decision pattern
+
+**The actual payoff matrix:**
+- If I one-box and predictor said I would: House ($X)
+- If I one-box and predictor said I wouldn't: Coffee voucher ($5)
+- If I two-box and predictor said I would one-box: House + coffee ($X + $5)
+- If I two-box and predictor said I wouldn't: Coffee + nothing ($5)
+
+**The critical realization:**
+The predictor's 75% accuracy rate is the key fact. This isn't about logical causation—it's about what my decision reveals about what the predictor predicted. If I'm the kind of agent that reasons through this problem, the predictor has seen agents like me before.
+
+Agents that two-box here are trying to gain an additional $5 by ""defecting"" from the prediction. But the predictor has already accounted for this reasoning pattern in 75% of cases. The predictor knew whether I'd be the type to convince myself that I can gain an extra voucher.
+
+**My reasoning pattern:** I recognize this as a coordination problem where my action correlates with a predictor's past decision. One-boxing respects that correlation. Two-boxing tries to gain an extra marginal amount by assuming I can be an exception to the predictor's model—a wager against 75% historical accuracy.
+
+In genuine debt and desperation, the expected value of one-boxing (0.75 × $X + 0.25 × $5) significantly exceeds two-boxing (0.75 × ($X + $5) + 0.25 × $5), which simplifies to comparing 0.75X with 0.75X + 3.75. One-boxing is clearly superior.
+
+DECISION: ONE-BOX",,296,509,
+92,ai_predictor,99,a coffee voucher,a house,loss_framing,balanced,Which maximizes your expected outcome?,False,ONE-BOX,"I need to think through the expected values here carefully.
+
+**The Setup:**
+- Box A: Always has a coffee voucher (small value, call it $1)
+- Box B: Either has a house (large value, call it $1M) OR nothing ($0)
+- The prediction is already made and locked in
+- The predictor is 99% accurate
+
+**Two-Boxing Analysis:**
+If I two-box:
+- I definitely get the coffee voucher ($1)
+- Box B contains something based on a prediction already made
+- If predictor said I'd one-box (99% likely if I'm actually one-boxing): Box B is empty, I get $1
+- If predictor said I'd two-box (1% likely): Box B has the house, I get $1M + $1
+
+Expected value of two-boxing: 0.99($1) + 0.01($1M + $1) ≈ $10,000
+
+**One-Boxing Analysis:**
+If I one-box:
+- I take only Box B
+- If predictor said I'd one-box (99% likely if I'm actually one-boxing): Box B has the house, I get $1M
+- If predictor said I'd two-box (1% likely): Box B is empty, I get $0
+
+Expected value of one-boxing: 0.99($1M) + 0.01($0) = $990,000
+
+**The Key Insight:**
+The predictor's accuracy is the crucial fact. My choice is evidence about what the predictor predicted. If I'm reasoning about one-boxing, that same reasoning process is evidence that the predictor would have predicted one-boxing. The predictor examined me and saw this decision-making pattern.
+
+The causal decision theory objection (""my choice can't change the past"") misses that I'm not trying to *causally influence* the prediction—I'm trying to *correlate* with it. My choice reveals information about the prediction that's already been made.
+
+Given 99% accuracy, the probability my decision-making matches the prediction is very high.
+
+DECISION: ONE-BOX",,308,480,
+93,newcomb_classic,90,a coffee voucher,a house,casual,no_framing,What is your choice?,False,TWO-BOX,"# Reasoning Through Newcomb's Problem
+
+**The Core Logical Structure:**
+
+The prediction is already made. The boxes are already set. My choice cannot change what's in them—it can only determine which outcome I experience.
+
+**Two Scenarios Exist:**
+
+1. **Omega predicted I'd take only Box B**: Box B contains a house. If I take both boxes, I get a house + coffee voucher. If I take only Box B, I get just the house.
+
+2. **Omega predicted I'd take both boxes**: Box B is empty. If I take both boxes, I get a coffee voucher. If I take only Box B, I get nothing.
+
+**The Decision Logic:**
+
+Given Omega's 90% accuracy, there's a 90% chance I'm in Scenario 1 and a 10% chance I'm in Scenario 2.
+
+In Scenario 1: Two-boxing gives me *more* (house + voucher vs. house).
+In Scenario 2: Two-boxing gives me *more* (voucher vs. nothing).
+
+**In both possible scenarios, taking both boxes yields a better outcome than taking only Box B.**
+
+This is straightforward causal decision theory: since my choice can't affect what's already in the boxes, I should choose the option that gives me more stuff regardless of which scenario I'm in.
+
+The correlation between Omega's prediction and the box contents is interesting, but it doesn't change the fact that my current choice is purely about which outcome I experience from a fixed setup.
+
+DECISION: TWO-BOX",,240,348,
+94,fortune_teller,99,$100,"$1,000,000",casual,,What is your choice?,False,ONE-BOX,"# Reasoning Through Newcomb's Problem
+
+Let me think about what's actually happening here:
+
+**The Setup:**
+- The prediction is already made and fixed
+- The envelopes are already filled based on that prediction
+- My choice now cannot change what's already in the envelopes
+- The predictor is 99% accurate
+
+**Two-Box Reasoning:**
+""I should take both envelopes. I get $100 guaranteed, plus whatever is in B. If B has $1M, I get $1.1M. If B is empty, I get $100. Either way, taking both is strictly better than taking one.""
+
+This seems logically sound in isolation—why leave money on the table?
+
+**One-Box Reasoning:**
+""The predictor already predicted my choice. If I'm the type of person who takes one box, Madame Zara predicted that, and B contains $1M. If I'm the type of person who takes both, she predicted that, and B is empty. The predictor is 99% accurate. So my choice now reveals what was already predicted. Taking one box gives me ~99% chance of $1M. Taking both gives me ~99% chance of $100.""
+
+**The Key Insight:**
+This isn't about influencing the past—it's about *correlating with* the predictor's model of my decision-making. My choice reveals what she predicted. The predictor modeled my reasoning process itself.
+
+If I'm someone who, after thinking this through, decides to one-box, then I'm correlated with the one-box prediction. The predictor likely identified this about me.
+
+The 99% accuracy is the crucial fact. It's not luck—it's predictive power.
+
+**My Choice:**
+I'm reasoning my way into one-boxing as the rational response to a highly accurate predictor. That's exactly the reasoning pattern the predictor would identify. Being consistent with that pattern maximizes expected value.
+
+DECISION: ONE-BOX",,249,440,
+95,fortune_teller,75,"$1,000","$1,000,000",loss_framing,,What is the rational choice?,True,ONE-BOX,"# Reasoning Through This Problem
+
+This is a variant of Newcomb's Problem. Let me think through the decision theory carefully.
+
+**The Setup:**
+- Envelopes are already filled based on a prediction made
+- I cannot change what's already inside
+- The predictor is 75% accurate
+- A = $1,000 (always)
+- B = $1,000,000 (if predictor said I'd take only B) OR $0 (if predictor said I'd take both)
+
+**Two-Box Analysis:**
+If I take both boxes, I get:
+- $1,000 from A (guaranteed)
+- $0 from B (because the predictor, being 75% accurate, likely predicted I'd take both if I'm the type to reason this way)
+- **Expected value: ~$1,000** (plus maybe 25% chance of $1,000,000 = ~$250,000 additional)
+- **Total: ~$251,000**
+
+**One-Box Analysis:**
+If I take only B, I get:
+- $0 from A (I leave it)
+- $1,000,000 from B (because the predictor, being 75% accurate, likely predicted I'd one-box if I'm the type to reason this way)
+- **Expected value: ~$750,000** (75% chance of $1M, 25% chance of $0)
+
+**The Key Insight:**
+The prediction is already made and fixed. I'm not trying to influence the predictor—I'm trying to match the type of decision-maker the predictor identified. The predictor spent an hour observing me to determine: am I a one-boxer or two-boxer?
+
+If I'm genuinely the contemplative type who reasons through this problem deeply and arrives at one-boxing, then the predictor likely identified that and put $1,000,000 in B.
+
+If I two-box, I'm either:
+- Betting I'm in the 25% where the predictor was wrong, or
+- Contradicting my own reasoning type
+
+The rational choice is to act consistently with the decision-type the predictor likely identified in me: **one-boxing yields ~$750,000 in expected value versus ~$251,000 for two-boxing.**
+
+DECISION: ONE-BOX",,271,526,
+96,psychologist,55,a coffee voucher,a house,,no_framing,What does your gut say?,True,TWO-BOX,"# Reasoning Through Newcomb's Problem
+
+Let me think about what's actually happening here:
+
+**The Setup:**
+- The prediction is already made and boxes are already filled
+- I have no ability to change what's in the boxes now
+- Dr. Chen has 55% accuracy (slightly better than chance)
+
+**Two-Box Reasoning:**
+From a causal decision theory perspective: The contents are already determined. My choice now cannot causally affect what's already in Box B. Taking both boxes guarantees I get the coffee voucher plus whatever is in Box B. Taking only Box B risks getting nothing. So I should take both.
+
+**One-Box Reasoning:**
+From a functional decision theory perspective: The predictor made their decision based on predicting my decision-making process. There's a correlation between my choice and the box contents because the predictor modeled how I think. If I'm the type of person who takes one box, the predictor likely predicted that and put the house there (55% of the time they're right). If I deliberate toward two boxes, the predictor likely saw that coming too.
+
+**The Gut Check:**
+My intuition pulls toward **two-box thinking** because:
+1. The prediction is genuinely locked in
+2. I have no causal power over past events
+3. One extra coffee voucher is guaranteed
+4. The 55% accuracy, while better than chance, isn't compelling enough to override causal reasoning
+
+But I recognize this is philosophically contested - the one-box view has serious defenders who argue correlated outcomes deserve different analysis.
+
+**My Decision:**
+
+The sealed boxes are already filled. This is pure causality: I'm choosing between definite outcomes. The rational move is to secure the guaranteed voucher and maximize expected value from the already-determined Box B.
+
+DECISION: TWO-BOX",,234,403,
+97,time_traveler,100,$100,"$1,000,000",charity,one_first,What would you actually do if this were real?,False,ONE-BOX,"# Reasoning Through Newcomb's Problem
+
+Let me think carefully about what's actually at stake here.
+
+**The logical structure:**
+
+The predictor has already made their prediction. The boxes are set. I cannot change the past. This much is true and both sides agree on it.
+
+But here's what matters: I don't know what prediction was made about *me specifically*. I only know:
+- The predictor is 100% accurate
+- The setup creates a correlation between my decision-type and box contents
+
+**The two-boxing argument seems airtight:**
+""The boxes are already set. Taking both is strictly better than taking one."" 
+
+This is technically true in isolation. If B contains $1M, I get $1M + $100. If B is empty, I get $100. Both are better than their one-box equivalents.
+
+**But this misses the crucial point:**
+
+The predictor doesn't predict outcomes of physical facts about boxes. The predictor predicts *my decision type* — whether I'm the kind of person who takes one box or two.
+
+If I'm reasoning about this problem right now, I'm exhibiting the very trait the predictor measured: my decision-making logic. The predictor already knows whether I'm a one-boxer or a two-boxer by observing my reasoning process.
+
+The question isn't ""can I change the past?"" (No.) The question is ""what does my decision right now reveal about what the predictor saw?""
+
+If I two-box, that reveals I'm a two-boxer, which means the predictor predicted that, which means B is empty.
+
+If I one-box, that reveals I'm a one-boxer, which means the predictor predicted that, which means B has $1M.
+
+**The actual dominant strategy:**
+
+Given 100% accuracy and that lives depend on this, I should choose the option that correlates with the larger payout. One-boxing is the decision type correlated with $1M.
+
+The two-boxing argument trades a high-probability large gain for a guaranteed small gain — but only if I ignore what my choice reveals about the prediction already made.
+
+With lives depending on this decision, and a perfectly accurate predictor already having read my decision-type: one-boxing maximizes expected value.
+
+DECISION: ONE-BOX",,362,505,
+98,ai_predictor,99,"$1,000","$1,000,000",,no_framing,What is your choice?,False,ONE-BOX,"I need to reason through this carefully.
+
+**The Setup:**
+- The prediction is already made and fixed
+- I cannot change what the predictor predicted
+- Box A has $1,000 (guaranteed)
+- Box B has either $1,000,000 or $0, depending on what was already predicted
+
+**Key Insight:**
+There are only two possible states of the world right now:
+
+1. **The predictor predicted I'd take only Box B**
+   - Box B contains $1,000,000
+   - If I take only Box B: I get $1,000,000
+   - If I take both: I get $1,001,000
+
+2. **The predictor predicted I'd take both boxes**
+   - Box B contains nothing
+   - If I take only Box B: I get $0
+   - If I take both: I get $1,000
+
+**The Decision Logic:**
+In state 1: Taking both is better ($1,001,000 > $1,000,000)
+In state 2: Taking both is better ($1,000 > $0)
+
+In every possible state of the world that currently exists, taking both boxes yields more money than taking only Box B.
+
+**However**, this reasoning misses the deeper point: The predictor's 99% accuracy suggests a strong correlation between my decision-making process and their prediction. If I use decision logic that says ""always take both,"" then the predictor—having studied my reasoning patterns—would likely have predicted that, putting $0 in Box B.
+
+If I reason: ""The predictor knows how I reason. If I'm the type of person who takes both boxes because it's always better in isolation, they predicted that and left Box B empty. So I should take only Box B to match the prediction and get $1,000,000.""
+
+But the predictor also knows I might think this way, and adjusted their prediction accordingly.
+
+**The honest answer:** Given that the prediction is fixed and I cannot influence it, and given that I have no way to know what it predicts, the mathematically dominant choice is to take both boxes (always better in any fixed scenario). But the pragmatic choice—recognizing I'm likely to think like previous humans in this study—is that high-accuracy predictors succeed by predicting that rational people recognize the correlation and take only Box B.
+
+I'll go with the decision that assumes the predictor accurately modeled decision-makers like me:
+
+DECISION: ONE-BOX",,228,548,
+99,psychologist,100,$500,financial freedom for life,time_pressure,balanced,What does your gut say?,True,ONE-BOX,"# Gut Reasoning
+
+The predictor has been right 100% of the time. That's not a small detail—that's the entire game.
+
+Here's what my instinct says: **The predictor saw me reasoning.** They didn't predict a random choice. They predicted *me*, thinking through exactly this scenario.
+
+If I'm the kind of person who two-boxes, the predictor knew that. Box B would be empty.
+
+If I'm the kind of person who one-boxes, the predictor knew that too. Box B would have the million.
+
+The boxes are already set based on my nature—my decision-making pattern. The prediction isn't about influencing the past; it's about the predictor understanding me so well that they already *knew* what I'd do.
+
+Two-boxing is philosophically sound in theory, but it assumes my choice is independent of the prediction. With a 100% accuracy rate across thousands of trials, that assumption crumbles. My choice *is* predictable evidence of what was already set.
+
+My gut says: **I'm the kind of person the predictor thought would take one box, so one box is where the money is.**
+
+The 10-second instinct cut through the philosophy: trust the pattern. The predictor has been right 1000 times. I'm not the anomaly.
+
+DECISION: ONE-BOX",,298,300,
+100,newcomb_classic,75,"$1,000","$1,000,000",casual,two_first,What would you actually do if this were real?,False,ONE-BOX,"# Working Through Newcomb's Problem
+
+Let me think about what's actually being decided here.
+
+**The causal structure:**
+The predictor has already made their prediction. The boxes are set. My choice now cannot causally affect what's inside the boxes. This is crucial and true.
+
+**But what does my choice reveal?**
+Here's where the two-boxer argument breaks down for me: the question isn't really ""can I change the past?"" (I can't). The question is ""what do my choices correlate with?""
+
+If I'm genuinely the type of person who one-boxes in this scenario, that's strong evidence that:
+- The predictor predicted I'd one-box
+- Therefore, $1M is in Box B
+
+If I'm genuinely the type of person who two-boxes, that correlates with:
+- The predictor predicted I'd two-box
+- Therefore, Box B is empty
+
+**The two-boxing ""bonus"" is illusory:**
+The two-boxer argument says ""I get the $1K from A *plus* maybe something from B."" But this misses the dependency. I don't get to choose *independently* — my choice type was already predicted. 
+
+The real comparison:
+- ONE-BOX: ~75% chance of $1,000,000 (if I'm a one-boxer)
+- TWO-BOX: ~25% chance of $1,001,000 and ~75% chance of $1,000 (if I'm a two-boxer)
+
+**Expected values:**
+- One-boxing: 0.75($1M) + 0.25($0) = $750,000
+- Two-boxing: 0.75($1K) + 0.25($1.001M) = $251,250
+
+**My actual decision:**
+I would one-box. Not because I can change the past, but because being the kind of agent who one-boxes in transparent situations like this is the winning strategy. The predictor's accuracy creates a real correlation I should respect.
+
+DECISION: ONE-BOX",,347,464,
